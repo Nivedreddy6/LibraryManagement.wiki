@@ -1,85 +1,122 @@
-[![Back to Repository](https://img.shields.io/badge/%E2%86%A9%EF%B8%8E_BACK_TO-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nivedreddy6/LibraryManagement) [![Live App](https://img.shields.io/badge/%E2%96%B2_LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://library-management-six-silk.vercel.app)
+<div align="center">
+
+[![Back to Repository](https://img.shields.io/badge/%E2%86%A9%EF%B8%8E_BACK_TO-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nivedreddy6/LibraryManagement)
+[![Live Demo](https://img.shields.io/badge/%E2%96%B2_LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://library-management-six-silk.vercel.app)
 
 # 🏗️ Architecture & Technology Stack
 
-This document details the architectural design patterns, state management strategies, routing structures, and library choices behind the **Library Management System**.
+</div>
 
 ---
 
-## 📐 High-Level Architecture Diagram
+## 🏛️ System Architecture
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    React 19 Application                     │
-│                                                             │
-│  ┌──────────────────────┐        ┌───────────────────────┐  │
-│  │   React Router DOM   │        │     Redux Toolkit     │  │
-│  │  - Public Routes     │        │  - favoriteSlice      │  │
-│  │  - ProtectedRoute    │        │  - LocalStorage Sync  │  │
-│  └──────────┬───────────┘        └───────────┬───────────┘  │
-│             │                                │              │
-│             ▼                                ▼              │
-│  ┌───────────────────────────────────────────────────────┐  │
-│  │                     Page Views                        │  │
-│  │  (Home, Books, Details, Favorites, Login, AddBook)    │  │
-│  └──────────────────────────┬────────────────────────────┘  │
-│                             │                               │
-│                             ▼                               │
-│  ┌───────────────────────────────────────────────────────┐  │
-│  │                   Axios API Layer                     │  │
-│  │             (src/services/api.js instance)            │  │
-│  └──────────────────────────┬────────────────────────────┘  │
-└─────────────────────────────┼───────────────────────────────┘
-                              │
-               ┌──────────────┴──────────────┐
-               ▼                             ▼
-       [ Local JSON Server ]      [ My JSON Server (Prod) ]
-         http://localhost:3000      GitHub Repo REST Mirror
+```mermaid
+graph TD
+    Client[🖥️ Client Web Browser] --> Router[🚦 React Router DOM v7]
+    
+    subgraph Frontend Core [React 19 + Redux State]
+        Router --> PublicViews[📖 Public Views: Home, Books, Details, Login]
+        Router --> ProtectedViews[🔒 Protected Views: AddBook, EditBook]
+        PublicViews & ProtectedViews <--> ReduxStore[📦 Redux Toolkit Store]
+        ReduxStore <--> LocalStorage[(💾 LocalStorage Favorites)]
+    end
+    
+    subgraph Data & Network Layer
+        PublicViews & ProtectedViews --> Axios[⚡ Axios API Client]
+        Axios -->|Development| LocalAPI[(🗄️ JSON Server @ localhost:3000)]
+        Axios -->|Production| RemoteAPI[(☁️ My JSON Server Cloud)]
+    end
 ```
 
 ---
 
-## 🧩 Core Architectural Components
+## 🧩 Architectural Breakdown
 
-### 1. State Management (Redux Toolkit)
-- **Store Configuration** (`src/app/store.js`): Single global Redux store initialized with Redux Toolkit's `configureStore`.
+### 1. Global State Management (Redux Toolkit)
+- **Store Entry** (`src/app/store.js`): Single store orchestrating app state.
 - **Favorites Slice** (`src/features/favoriteSlice.js`):
-  - Manages an array of favorited books (`items`).
-  - Automatically initializes from `localStorage.getItem("favorites")`.
-  - Dispatches `addToFavorites`, `removeFromFavorites`, and `clearFavorites` actions.
-  - Automatically synchronizes updates to browser `localStorage`.
+  - **State**: Array of favorited book entities.
+  - **Rehydration**: Initial state is seamlessly restored from `localStorage`.
+  - **Actions**: `addToFavorites`, `removeFromFavorites`, `clearFavorites`.
+  - **Side-Effects**: Synchronous persistence updates to browser `localStorage`.
 
-### 2. Client-Side Routing (React Router DOM v7)
-- Defined in `src/routes/AppRoutes.jsx`.
-- Supports dynamic URL params (e.g. `/books/:id`, `/edit-book/:id`).
-- Route Guarding with `ProtectedRoute`:
+### 2. Client-Side Routing (React Router v7)
+- Dynamic route parameters: `/books/:id`, `/edit-book/:id`.
+- **Protected Route Pattern**:
   ```jsx
-  // Checks localStorage authentication session before rendering protected child views
-  const isAuth = localStorage.getItem("isLoggedIn") === "true";
-  return isAuth ? children : <Navigate to="/login" replace />;
+  export default function ProtectedRoute({ children }) {
+    const isAuthenticated = localStorage.getItem("isLoggedIn") === "true";
+    return isAuthenticated ? children : <Navigate to="/login" replace />;
+  }
   ```
 
 ### 3. Service Layer (Axios)
-- Centralized Axios client (`src/services/api.js`) handles base URLs:
-  - **Dev Mode**: Uses `http://localhost:3000` (or `VITE_API_BASE_URL`).
-  - **Prod Mode**: Automatically points to My JSON Server online endpoint.
-
-### 4. UI & Design System
-- Built with custom CSS utilizing modern CSS variables for dark themes and glassmorphism.
-- Responsive CSS Grid and Flexbox layouts.
-- Dynamic icons powered by **Lucide React**.
+- Automated environment-based endpoint switching (`src/services/api.js`):
+  - In `DEV`: points to local mock server `http://localhost:3000`.
+  - In `PROD`: routes calls to `https://my-json-server.typicode.com/Nivedreddy6/LibraryManagement`.
 
 ---
 
-## 🛠️ Complete Tech Stack Reference
+## 🛠️ Complete Technology Matrix
 
-| Technology | Role | Key Benefit |
-| :--- | :--- | :--- |
-| **React 19** | View Library | Component composition, modern concurrent features |
-| **Vite 8** | Build Engine | Sub-millisecond HMR and lightning fast bundling |
-| **Redux Toolkit** | State Container | Standardized, boilerplate-free state management |
-| **React Router v7** | Routing | Declarative routing with route guards |
-| **Axios** | HTTP Client | Promise-based request handling with interceptor support |
-| **JSON Server** | Mock Backend | Full REST simulation with zero backend setup |
-| **Oxlint** | Static Analysis | Rust-powered linting ensuring code quality |
-| **Lucide React** | Iconography | High-quality, tree-shakeable SVG icons |
+<table>
+  <thead>
+    <tr>
+      <th>Layer</th>
+      <th>Technology</th>
+      <th>Version</th>
+      <th>Key Role in Project</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Core Framework</b></td>
+      <td><img src="https://img.shields.io/badge/React-19.2-20232A?style=flat-square&logo=react" /></td>
+      <td><code>19.2.x</code></td>
+      <td>Component architecture, hooks, and virtual DOM rendering</td>
+    </tr>
+    <tr>
+      <td><b>Build Engine</b></td>
+      <td><img src="https://img.shields.io/badge/Vite-8.1-646CFF?style=flat-square&logo=vite" /></td>
+      <td><code>8.1.x</code></td>
+      <td>Lightning-fast bundling, ES modules, and instant HMR</td>
+    </tr>
+    <tr>
+      <td><b>State Container</b></td>
+      <td><img src="https://img.shields.io/badge/Redux_Toolkit-2.12-764ABC?style=flat-square&logo=redux" /></td>
+      <td><code>2.12.x</code></td>
+      <td>Global favorites state and synchronized storage middleware</td>
+    </tr>
+    <tr>
+      <td><b>Routing</b></td>
+      <td><img src="https://img.shields.io/badge/React_Router-v7.18-CA4245?style=flat-square&logo=react-router" /></td>
+      <td><code>7.18.x</code></td>
+      <td>SPA routing, URL parameters, and auth guards</td>
+    </tr>
+    <tr>
+      <td><b>HTTP Client</b></td>
+      <td><img src="https://img.shields.io/badge/Axios-1.18-5A29E4?style=flat-square&logo=axios" /></td>
+      <td><code>1.18.x</code></td>
+      <td>Promise-based HTTP client with baseURL configuration</td>
+    </tr>
+    <tr>
+      <td><b>Mock Server</b></td>
+      <td><img src="https://img.shields.io/badge/JSON_Server-0.17-080808?style=flat-square&logo=json" /></td>
+      <td><code>0.17.x</code></td>
+      <td>Local REST API mock backend serving <code>db.json</code></td>
+    </tr>
+    <tr>
+      <td><b>Icon Library</b></td>
+      <td><img src="https://img.shields.io/badge/Lucide_React-F56565?style=flat-square&logo=lucide" /></td>
+      <td>Latest</td>
+      <td>Clean, accessible, tree-shakable SVG UI icons</td>
+    </tr>
+    <tr>
+      <td><b>Hosting</b></td>
+      <td><img src="https://img.shields.io/badge/Vercel-Deployed-000000?style=flat-square&logo=vercel" /></td>
+      <td>Edge CDN</td>
+      <td>Automated CI/CD deployment with SPA URL rewriting</td>
+    </tr>
+  </tbody>
+</table>

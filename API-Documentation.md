@@ -1,26 +1,29 @@
-[![Back to Repository](https://img.shields.io/badge/%E2%86%A9%EF%B8%8E_BACK_TO-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nivedreddy6/LibraryManagement) [![Live App](https://img.shields.io/badge/%E2%96%B2_LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://library-management-six-silk.vercel.app)
+<div align="center">
 
-# 📡 API Documentation & Schema
+[![Back to Repository](https://img.shields.io/badge/%E2%86%A9%EF%B8%8E_BACK_TO-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nivedreddy6/LibraryManagement)
+[![Live Demo](https://img.shields.io/badge/%E2%96%B2_LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://library-management-six-silk.vercel.app)
 
-The **Library Management System** communicates with a RESTful API powered by `json-server` in development and **My JSON Server** in production.
+# 📡 REST API & Schema Reference
 
----
-
-## 🌐 Endpoints Overview
-
-| Method | Endpoint | Description | Auth Required |
-| :--- | :--- | :--- | :--- |
-| `GET` | `/books` | Retrieve array of all books | No |
-| `GET` | `/books/:id` | Retrieve single book by ID | No |
-| `POST` | `/books` | Create a new book entry | Yes |
-| `PUT` / `PATCH` | `/books/:id` | Update existing book entry | Yes |
-| `DELETE` | `/books/:id` | Delete book entry | Yes |
-| `GET` | `/users` | List registered users | No |
-| `POST` | `/users` | Register a new user | No |
+</div>
 
 ---
 
-## 📚 Book Object Schema (`/books`)
+## 🌐 Endpoints Summary
+
+| Method | Route | Description | Auth Guarded |
+| :--- | :--- | :--- | :---: |
+| `GET` | `/books` | Retrieve list of all library books | ❌ |
+| `GET` | `/books/:id` | Retrieve single book details by ID | ❌ |
+| `POST` | `/books` | Create a new book record | ✅ |
+| `PUT` | `/books/:id` | Update an existing book record | ✅ |
+| `DELETE` | `/books/:id` | Remove a book record by ID | ✅ |
+| `GET` | `/users` | Retrieve registered users list | ❌ |
+| `POST` | `/users` | Register a new user | ❌ |
+
+---
+
+## 📚 Book Object Model (`/books`)
 
 ```json
 {
@@ -37,52 +40,35 @@ The **Library Management System** communicates with a RESTful API powered by `js
 }
 ```
 
-### Field Descriptions
-
-| Field | Type | Required | Description |
-| :--- | :--- | :--- | :--- |
-| `id` | `string` / `number` | Auto | Unique identifier for the book |
-| `title` | `string` | Yes | Title of the book |
-| `author` | `string` | Yes | Author or primary contributor |
-| `category` | `string` | Yes | Genre / field (e.g., Computer Science, Sci-Fi) |
-| `shelf` | `string` | No | Physical location in the library |
-| `loanDuration` | `string` | No | Allowable loan period (e.g., "14 Days") |
-| `rating` | `number` | No | Reader rating score (1.0 to 5.0) |
-| `budget` | `string` | No | Cost/value tier (`Low`, `Medium`, `High`) |
-| `coverImage` | `string` (URL) | No | Cover image URL |
-| `highlights` | `string` | No | Short synopsis or key summary points |
-
 ---
 
-## 👤 User Object Schema (`/users`)
+## 👤 User Model (`/users`)
 
 ```json
 {
   "id": "1",
   "name": "Jane Doe",
   "email": "jane@example.com",
-  "password": "hashed_or_plain_password"
+  "password": "user_password"
 }
 ```
 
 ---
 
-## 💻 Axios Client Integration
-
-All frontend requests use the configured Axios singleton in `src/services/api.js`:
+## ⚡ Frontend API Client (`src/services/api.js`)
 
 ```javascript
-import api from "../services/api";
+import axios from "axios";
 
-// Example: Fetch all books
-export const fetchBooks = async () => {
-  const response = await api.get("/books");
-  return response.data;
-};
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL ||
+  (import.meta.env.DEV
+    ? "http://localhost:3000"
+    : "https://my-json-server.typicode.com/Nivedreddy6/LibraryManagement");
 
-// Example: Create a new book
-export const createBook = async (bookData) => {
-  const response = await api.post("/books", bookData);
-  return response.data;
-};
+const api = axios.create({
+  baseURL: API_BASE_URL
+});
+
+export default api;
 ```

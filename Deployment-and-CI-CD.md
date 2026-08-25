@@ -1,24 +1,38 @@
-[![Back to Repository](https://img.shields.io/badge/%E2%86%A9%EF%B8%8E_BACK_TO-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nivedreddy6/LibraryManagement) [![Live App](https://img.shields.io/badge/%E2%96%B2_LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://library-management-six-silk.vercel.app)
+<div align="center">
 
-# 🚀 Deployment & CI/CD Guide
+[![Back to Repository](https://img.shields.io/badge/%E2%86%A9%EF%B8%8E_BACK_TO-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nivedreddy6/LibraryManagement)
+[![Live Demo](https://img.shields.io/badge/%E2%96%B2_LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://library-management-six-silk.vercel.app)
 
-This guide details how the **Library Management System** is built, configured, and deployed for production.
+# 🚀 Deployment & Continuous Delivery
+
+</div>
 
 ---
 
 ## 🌐 Production Architecture
 
-- **Frontend Hosting**: [Vercel](https://vercel.com/)
-- **Live Mock API**: [My JSON Server](https://my-json-server.typicode.com/)
-- **Repository Source**: [GitHub - Nivedreddy6/LibraryManagement](https://github.com/Nivedreddy6/LibraryManagement)
+```
+  ┌───────────────────────────────────────────────────────────┐
+  │                 Vercel Global Edge Network                │
+  │   - Automated Git Deployments on push to 'main'           │
+  │   - SPA Rewrites via vercel.json                          │
+  │   - SSL / HTTPS by default                                │
+  └─────────────────────────────┬─────────────────────────────┘
+                                │
+                                ▼
+  ┌───────────────────────────────────────────────────────────┐
+  │                 My JSON Server (REST API)                 │
+  │   - Synced with db.json in GitHub repo                    │
+  │   - Full mock REST API endpoints                          │
+  └───────────────────────────────────────────────────────────┘
+```
 
 ---
 
-## ⚡ Vercel Deployment Configuration
+## ⚡ Vercel SPA Routing Configuration
 
-Because this application is a Single Page Application (SPA) using client-side routing via React Router DOM, URL rewrites are required so direct sub-route visits (e.g. `/books`, `/favorites`) resolve to `index.html`.
+To enable client-side navigation with React Router without 404 errors on page reload, `vercel.json` rewrites all incoming routes to `index.html`:
 
-### `vercel.json` Configuration
 ```json
 {
   "rewrites": [
@@ -32,24 +46,12 @@ Because this application is a Single Page Application (SPA) using client-side ro
 
 ---
 
-## 📦 Building for Production
-
-To create an optimized production bundle locally:
+## 📦 Production Build Pipeline
 
 ```bash
-# Generate production bundle in /dist
+# Compile and optimize production assets
 npm run build
 
-# Preview production build locally
+# Preview build locally before pushing
 npm run preview
 ```
-
-The output artifacts in `dist/` are minified, tree-shaken, and ready for deployment on any static CDN or hosting provider.
-
----
-
-## 🔄 My JSON Server Integration
-
-The production frontend automatically points to My JSON Server when built for production:
-- Source data is directly synchronized from the `db.json` file in the GitHub repository's main branch.
-- Any updates pushed to `db.json` on GitHub are instantly reflected in the live mock API.

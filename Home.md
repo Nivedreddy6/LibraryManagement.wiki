@@ -132,6 +132,12 @@ graph TD
 
 ---
 
+## 📂 Project Architecture & Directory Layout
+
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-project-structure.svg" width="100%" alt="Project Architecture Tree" />
+
+---
+
 ## ⚡ Quick Start
 
 ```bash

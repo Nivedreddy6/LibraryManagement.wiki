@@ -1,115 +1,152 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 420" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" width="100%" height="100%">
   <defs>
     <!-- Background Gradient -->
     <linearGradient id="treeBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0a0f1d" />
+      <stop offset="0%" stop-color="#080d1a" />
       <stop offset="50%" stop-color="#0f172a" />
-      <stop offset="100%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#180e29" />
     </linearGradient>
 
     <!-- Radial Glowing Orbs -->
-    <radialGradient id="treeGlow1" cx="20%" cy="30%" r="50%">
+    <radialGradient id="treeGlow1" cx="15%" cy="25%" r="50%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="treeGlow2" cx="80%" cy="70%" r="50%">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    <radialGradient id="treeGlow2" cx="85%" cy="75%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0" />
     </radialGradient>
 
     <!-- Border Gradient -->
     <linearGradient id="treeBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
-      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.4" />
-      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.7" />
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.8" />
     </linearGradient>
-
-    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur" />
-      <feComposite in="SourceGraphic" in2="blur" operator="over" />
-    </filter>
   </defs>
 
   <!-- Background Base -->
-  <rect width="850" height="420" rx="14" fill="url(#treeBg)" />
-  <circle cx="150" cy="120" r="140" fill="url(#treeGlow1)" />
-  <circle cx="700" cy="300" r="160" fill="url(#treeGlow2)" />
-  <rect x="2" y="2" width="846" height="416" rx="12" fill="none" stroke="url(#treeBorder)" stroke-width="1.5" />
+  <rect width="920" height="620" rx="16" fill="url(#treeBg)" />
+  <circle cx="140" cy="140" r="160" fill="url(#treeGlow1)" />
+  <circle cx="780" cy="460" r="180" fill="url(#treeGlow2)" />
+  <rect x="2" y="2" width="916" height="616" rx="14" fill="none" stroke="url(#treeBorder)" stroke-width="1.5" />
 
   <!-- Header Bar -->
-  <g transform="translate(30, 24)">
-    <rect width="40" height="40" rx="10" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-width="1.2" />
-    <text x="9" y="27" font-size="20">📁</text>
-    <text x="52" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="16" fill="#ffffff" letter-spacing="0.5px">PROJECT ARCHITECTURE TREE</text>
-    <text x="52" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="11" fill="#94a3b8">Interactive modular directory layout &amp; component breakdown</text>
+  <g transform="translate(30, 22)">
+    <rect width="42" height="42" rx="10" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-width="1.2" />
+    <text x="10" y="28" font-size="20">📁</text>
+    <text x="54" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="16" fill="#ffffff" letter-spacing="0.5px">COMPLETE PROJECT ARCHITECTURE &amp; FILE INVENTORY</text>
+    <text x="54" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="11" fill="#94a3b8">Granular file tree breakdown across all folders, components, routes &amp; state slices</text>
   </g>
 
-  <!-- Left Column: Visual Tree Structure -->
-  <g transform="translate(30, 80)">
-    <rect width="410" height="315" rx="10" fill="#090d16" fill-opacity="0.9" stroke="#1e293b" stroke-width="1.5" />
+  <!-- Left Column: Detailed File Tree -->
+  <g transform="translate(30, 78)">
+    <rect width="440" height="515" rx="10" fill="#090d16" fill-opacity="0.9" stroke="#1e293b" stroke-width="1.5" />
 
     <!-- Root -->
-    <text x="20" y="30" font-family="'Fira Code', monospace" font-weight="700" font-size="13" fill="#38bdf8">📦 LibraryManagement/</text>
+    <text x="20" y="26" font-family="'Fira Code', monospace" font-weight="700" font-size="12" fill="#38bdf8">📦 LibraryManagement/</text>
 
     <!-- Branch Lines -->
-    <path d="M 32 38 L 32 290 M 32 55 L 48 55 M 32 80 L 48 80 M 32 245 L 48 245 M 32 265 L 48 265 M 32 285 L 48 285" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.5" fill="none" />
+    <path d="M 32 34 L 32 490 M 32 46 L 46 46 M 32 66 L 46 66 M 32 450 L 46 450 M 32 468 L 46 468 M 32 486 L 46 486" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.5" fill="none" />
     
     <!-- public/ -->
-    <text x="52" y="59" font-family="'Fira Code', monospace" font-weight="600" font-size="12" fill="#cbd5e1">├── 📁 <tspan fill="#60a5fa">public/</tspan> <tspan fill="#64748b" font-size="10"># Static assets</tspan></text>
+    <text x="50" y="50" font-family="'Fira Code', monospace" font-size="11" fill="#94a3b8">├── 📁 <tspan fill="#60a5fa" font-weight="600">public/</tspan> <tspan fill="#64748b">(Static icons &amp; assets)</tspan></text>
 
     <!-- src/ -->
-    <text x="52" y="84" font-family="'Fira Code', monospace" font-weight="600" font-size="12" fill="#cbd5e1">├── 📁 <tspan fill="#38bdf8">src/</tspan></text>
+    <text x="50" y="70" font-family="'Fira Code', monospace" font-size="11" fill="#94a3b8">├── 📁 <tspan fill="#38bdf8" font-weight="700">src/</tspan></text>
     
-    <!-- Sub-branch lines for src/ -->
-    <path d="M 68 90 L 68 225 M 68 105 L 80 105 M 68 125 L 80 125 M 68 145 L 80 145 M 68 165 L 80 165 M 68 185 L 80 185 M 68 205 L 80 205 M 68 225 L 80 225" stroke="#818cf8" stroke-opacity="0.5" stroke-width="1.5" fill="none" />
+    <!-- src sub-branches -->
+    <path d="M 64 78 L 64 430" stroke="#818cf8" stroke-opacity="0.4" stroke-width="1.5" fill="none" />
 
-    <!-- src children -->
-    <text x="85" y="109" font-family="'Fira Code', monospace" font-size="11" fill="#cbd5e1">├── 📁 <tspan fill="#c084fc">app/</tspan> <tspan fill="#64748b" font-size="10"># Redux store.js</tspan></text>
-    <text x="85" y="129" font-family="'Fira Code', monospace" font-size="11" fill="#cbd5e1">├── 📁 <tspan fill="#34d399">components/</tspan> <tspan fill="#64748b" font-size="10"># Navbar, BookCard</tspan></text>
-    <text x="85" y="149" font-family="'Fira Code', monospace" font-size="11" fill="#cbd5e1">├── 📁 <tspan fill="#f472b6">features/</tspan> <tspan fill="#64748b" font-size="10"># favoriteSlice.js</tspan></text>
-    <text x="85" y="169" font-family="'Fira Code', monospace" font-size="11" fill="#cbd5e1">├── 📁 <tspan fill="#fbbf24">pages/</tspan> <tspan fill="#64748b" font-size="10"># Home, Books, Details</tspan></text>
-    <text x="85" y="189" font-family="'Fira Code', monospace" font-size="11" fill="#cbd5e1">├── 📁 <tspan fill="#f87171">routes/</tspan> <tspan fill="#64748b" font-size="10"># ProtectedRoute.jsx</tspan></text>
-    <text x="85" y="209" font-family="'Fira Code', monospace" font-size="11" fill="#cbd5e1">├── 📁 <tspan fill="#60a5fa">services/</tspan> <tspan fill="#64748b" font-size="10"># Axios api.js</tspan></text>
-    <text x="85" y="229" font-family="'Fira Code', monospace" font-size="11" fill="#cbd5e1">└── 📄 <tspan fill="#e2e8f0">App.jsx, index.css, main.jsx</tspan></text>
+    <!-- 1. app/ -->
+    <text x="75" y="88" font-family="'Fira Code', monospace" font-size="10.5" fill="#94a3b8">├── 📁 <tspan fill="#c084fc" font-weight="600">app/</tspan></text>
+    <text x="95" y="104" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">└── 📄 <tspan fill="#e2e8f0">store.js</tspan> <tspan fill="#a855f7">➔ Redux store setup</tspan></text>
 
-    <!-- Root configs -->
-    <text x="52" y="249" font-family="'Fira Code', monospace" font-size="11" fill="#cbd5e1">├── 🗄️ <tspan fill="#34d399">db.json</tspan> <tspan fill="#64748b" font-size="10"># JSON Server Mock DB</tspan></text>
-    <text x="52" y="269" font-family="'Fira Code', monospace" font-size="11" fill="#cbd5e1">├── ☁️ <tspan fill="#38bdf8">vercel.json</tspan> <tspan fill="#64748b" font-size="10"># SPA URL Rewrites</tspan></text>
-    <text x="52" y="289" font-family="'Fira Code', monospace" font-size="11" fill="#cbd5e1">└── ⚡ <tspan fill="#f59e0b">package.json &amp; vite.config.js</tspan></text>
+    <!-- 2. components/ -->
+    <text x="75" y="122" font-family="'Fira Code', monospace" font-size="10.5" fill="#94a3b8">├── 📁 <tspan fill="#34d399" font-weight="600">components/</tspan></text>
+    <text x="95" y="138" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">├── ⚛️ <tspan fill="#e2e8f0">Navbar.jsx</tspan> <tspan fill="#34d399">➔ Nav, Search &amp; Counter</tspan></text>
+    <text x="95" y="154" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">└── 🎴 <tspan fill="#e2e8f0">BookCard.jsx</tspan> <tspan fill="#34d399">➔ Card Grid &amp; Bookmark</tspan></text>
+
+    <!-- 3. features/ -->
+    <text x="75" y="172" font-family="'Fira Code', monospace" font-size="10.5" fill="#94a3b8">├── 📁 <tspan fill="#f472b6" font-weight="600">features/</tspan></text>
+    <text x="95" y="188" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">└── ❤️ <tspan fill="#e2e8f0">favoriteSlice.js</tspan> <tspan fill="#f472b6">➔ Favorites + Sync</tspan></text>
+
+    <!-- 4. pages/ -->
+    <text x="75" y="206" font-family="'Fira Code', monospace" font-size="10.5" fill="#94a3b8">├── 📁 <tspan fill="#fbbf24" font-weight="600">pages/</tspan></text>
+    <text x="95" y="222" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">├── 🏠 <tspan fill="#e2e8f0">Home.jsx</tspan> <tspan fill="#64748b">➔ Landing &amp; Showcase</tspan></text>
+    <text x="95" y="238" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">├── 📖 <tspan fill="#e2e8f0">Books.jsx</tspan> <tspan fill="#64748b">➔ Filter &amp; Catalog</tspan></text>
+    <text x="95" y="254" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">├── 🔍 <tspan fill="#e2e8f0">BookDetails.jsx</tspan> <tspan fill="#64748b">➔ Book Metadata</tspan></text>
+    <text x="95" y="270" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">├── 💖 <tspan fill="#e2e8f0">Favorites.jsx</tspan> <tspan fill="#64748b">➔ Redux Bookmarks</tspan></text>
+    <text x="95" y="286" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">├── ➕ <tspan fill="#e2e8f0">AddBook.jsx</tspan> <tspan fill="#f87171">➔ Guarded Create</tspan></text>
+    <text x="95" y="302" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">├── ✏️ <tspan fill="#e2e8f0">EditBook.jsx</tspan> <tspan fill="#f87171">➔ Guarded Update</tspan></text>
+    <text x="95" y="318" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">├── 🔐 <tspan fill="#e2e8f0">Login.jsx &amp; Register.jsx</tspan></text>
+    <text x="95" y="334" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">└── 🚪 <tspan fill="#e2e8f0">Logout.jsx</tspan></text>
+
+    <!-- 5. routes/ -->
+    <text x="75" y="352" font-family="'Fira Code', monospace" font-size="10.5" fill="#94a3b8">├── 📁 <tspan fill="#f87171" font-weight="600">routes/</tspan></text>
+    <text x="95" y="368" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">├── 🚦 <tspan fill="#e2e8f0">AppRoutes.jsx</tspan> <tspan fill="#f87171">➔ Route Hierarchy</tspan></text>
+    <text x="95" y="384" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">└── 🔒 <tspan fill="#e2e8f0">ProtectedRoute.jsx</tspan> <tspan fill="#f87171">➔ Auth Guard</tspan></text>
+
+    <!-- 6. services/ -->
+    <text x="75" y="402" font-family="'Fira Code', monospace" font-size="10.5" fill="#94a3b8">├── 📁 <tspan fill="#60a5fa" font-weight="600">services/</tspan></text>
+    <text x="95" y="418" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">└── ⚡ <tspan fill="#e2e8f0">api.js</tspan> <tspan fill="#60a5fa">➔ Axios REST Client</tspan></text>
+
+    <!-- Core App Files -->
+    <text x="75" y="436" font-family="'Fira Code', monospace" font-size="10" fill="#cbd5e1">└── 📄 <tspan fill="#38bdf8">App.jsx, App.css, index.css, main.jsx</tspan></text>
+
+    <!-- Root Config Files -->
+    <text x="50" y="454" font-family="'Fira Code', monospace" font-size="10.5" fill="#cbd5e1">├── 🗄️ <tspan fill="#34d399">db.json</tspan> <tspan fill="#64748b">➔ JSON Server Mock Database</tspan></text>
+    <text x="50" y="472" font-family="'Fira Code', monospace" font-size="10.5" fill="#cbd5e1">├── ☁️ <tspan fill="#38bdf8">vercel.json</tspan> <tspan fill="#64748b">➔ SPA Rewrite Rule</tspan></text>
+    <text x="50" y="490" font-family="'Fira Code', monospace" font-size="10.5" fill="#cbd5e1">└── ⚡ <tspan fill="#f59e0b">package.json &amp; vite.config.js</tspan></text>
   </g>
 
-  <!-- Right Column: Categorized Module Cards -->
-  <g transform="translate(460, 80)">
-    <!-- Card 1: State & Store -->
+  <!-- Right Column: Granular Module Breakdown Cards -->
+  <g transform="translate(490, 78)">
+    
+    <!-- Box 1: Store & Features -->
     <g transform="translate(0, 0)">
-      <rect width="360" height="70" rx="8" fill="#090d16" fill-opacity="0.9" stroke="#a855f7" stroke-width="1.2" />
-      <text x="14" y="25" font-family="-apple-system, sans-serif" font-weight="800" font-size="13" fill="#c084fc">📦 STATE &amp; REDUX SLICES</text>
-      <text x="14" y="44" font-family="-apple-system, sans-serif" font-weight="500" font-size="11" fill="#cbd5e1">• src/app/store.js &amp; src/features/favoriteSlice.js</text>
-      <text x="14" y="60" font-family="-apple-system, sans-serif" font-weight="600" font-size="10" fill="#38bdf8">Global state with automatic localStorage persistence</text>
+      <rect width="395" height="75" rx="8" fill="#090d16" fill-opacity="0.95" stroke="#c084fc" stroke-width="1.2" />
+      <text x="14" y="22" font-family="-apple-system, sans-serif" font-weight="800" font-size="12" fill="#c084fc">📦 STATE MANAGEMENT (src/app, src/features)</text>
+      <text x="14" y="40" font-family="-apple-system, sans-serif" font-size="10.5" fill="#e2e8f0">• <tspan font-weight="700" fill="#c084fc">store.js</tspan>: Central Redux store via configureStore()</text>
+      <text x="14" y="58" font-family="-apple-system, sans-serif" font-size="10.5" fill="#e2e8f0">• <tspan font-weight="700" fill="#f472b6">favoriteSlice.js</tspan>: Bookmarking + LocalStorage sync</text>
     </g>
 
-    <!-- Card 2: UI & Views -->
-    <g transform="translate(0, 80)">
-      <rect width="360" height="70" rx="8" fill="#090d16" fill-opacity="0.9" stroke="#38bdf8" stroke-width="1.2" />
-      <text x="14" y="25" font-family="-apple-system, sans-serif" font-weight="800" font-size="13" fill="#38bdf8">⚛️ UI COMPONENTS &amp; PAGES</text>
-      <text x="14" y="44" font-family="-apple-system, sans-serif" font-weight="500" font-size="11" fill="#cbd5e1">• Navbar, BookCard, Books, Favorites, Details</text>
-      <text x="14" y="60" font-family="-apple-system, sans-serif" font-weight="600" font-size="10" fill="#34d399">Responsive glassmorphism theme &amp; Lucide icons</text>
+    <!-- Box 2: Components -->
+    <g transform="translate(0, 85)">
+      <rect width="395" height="75" rx="8" fill="#090d16" fill-opacity="0.95" stroke="#34d399" stroke-width="1.2" />
+      <text x="14" y="22" font-family="-apple-system, sans-serif" font-weight="800" font-size="12" fill="#34d399">⚛️ REUSABLE COMPONENTS (src/components)</text>
+      <text x="14" y="40" font-family="-apple-system, sans-serif" font-size="10.5" fill="#e2e8f0">• <tspan font-weight="700" fill="#34d399">Navbar.jsx</tspan>: Global navigation, search bar &amp; badge</text>
+      <text x="14" y="58" font-family="-apple-system, sans-serif" font-size="10.5" fill="#e2e8f0">• <tspan font-weight="700" fill="#38bdf8">BookCard.jsx</tspan>: Responsive book cover, rating &amp; favorite</text>
     </g>
 
-    <!-- Card 3: Routing & Services -->
-    <g transform="translate(0, 160)">
-      <rect width="360" height="70" rx="8" fill="#090d16" fill-opacity="0.9" stroke="#f43f5e" stroke-width="1.2" />
-      <text x="14" y="25" font-family="-apple-system, sans-serif" font-weight="800" font-size="13" fill="#f43f5e">🚦 ROUTING &amp; REST API LAYER</text>
-      <text x="14" y="44" font-family="-apple-system, sans-serif" font-weight="500" font-size="11" fill="#cbd5e1">• src/routes/ProtectedRoute.jsx &amp; src/services/api.js</text>
-      <text x="14" y="60" font-family="-apple-system, sans-serif" font-weight="600" font-size="10" fill="#fbbf24">Auth route guards &amp; Axios dual-environment client</text>
+    <!-- Box 3: Pages & Views -->
+    <g transform="translate(0, 170)">
+      <rect width="395" height="115" rx="8" fill="#090d16" fill-opacity="0.95" stroke="#fbbf24" stroke-width="1.2" />
+      <text x="14" y="22" font-family="-apple-system, sans-serif" font-weight="800" font-size="12" fill="#fbbf24">📖 VIEWS &amp; PAGES (src/pages)</text>
+      <text x="14" y="40" font-family="-apple-system, sans-serif" font-size="10" fill="#e2e8f0">• <tspan font-weight="700" fill="#60a5fa">Home.jsx, Books.jsx</tspan>: Showcase &amp; multi-filtered catalog</text>
+      <text x="14" y="56" font-family="-apple-system, sans-serif" font-size="10" fill="#e2e8f0">• <tspan font-weight="700" fill="#a78bfa">BookDetails.jsx, Favorites.jsx</tspan>: Full info &amp; saved list</text>
+      <text x="14" y="72" font-family="-apple-system, sans-serif" font-size="10" fill="#e2e8f0">• <tspan font-weight="700" fill="#f87171">AddBook.jsx, EditBook.jsx</tspan>: Protected CRUD forms</text>
+      <text x="14" y="88" font-family="-apple-system, sans-serif" font-size="10" fill="#e2e8f0">• <tspan font-weight="700" fill="#34d399">Login.jsx, Register.jsx, Logout.jsx</tspan>: Auth flows</text>
     </g>
 
-    <!-- Card 4: Config & Deployment -->
-    <g transform="translate(0, 240)">
-      <rect width="360" height="75" rx="8" fill="#090d16" fill-opacity="0.9" stroke="#10b981" stroke-width="1.2" />
-      <text x="14" y="25" font-family="-apple-system, sans-serif" font-weight="800" font-size="13" fill="#34d399">☁️ DATABASE &amp; CLOUD CONFIG</text>
-      <text x="14" y="44" font-family="-apple-system, sans-serif" font-weight="500" font-size="11" fill="#cbd5e1">• db.json, vercel.json, vite.config.js</text>
-      <text x="14" y="60" font-family="-apple-system, sans-serif" font-weight="600" font-size="10" fill="#a78bfa">Continuous Vercel deployment &amp; My JSON Server sync</text>
+    <!-- Box 4: Routing & Services -->
+    <g transform="translate(0, 295)">
+      <rect width="395" height="85" rx="8" fill="#090d16" fill-opacity="0.95" stroke="#f43f5e" stroke-width="1.2" />
+      <text x="14" y="22" font-family="-apple-system, sans-serif" font-weight="800" font-size="12" fill="#f43f5e">🚦 ROUTING &amp; API CLIENT (src/routes, src/services)</text>
+      <text x="14" y="40" font-family="-apple-system, sans-serif" font-size="10.5" fill="#e2e8f0">• <tspan font-weight="700" fill="#f43f5e">AppRoutes.jsx</tspan>: Route mappings (/books, /favorites, etc.)</text>
+      <text x="14" y="56" font-family="-apple-system, sans-serif" font-size="10.5" fill="#e2e8f0">• <tspan font-weight="700" fill="#fbbf24">ProtectedRoute.jsx</tspan>: Guards /add-book &amp; /edit-book</text>
+      <text x="14" y="72" font-family="-apple-system, sans-serif" font-size="10.5" fill="#e2e8f0">• <tspan font-weight="700" fill="#60a5fa">api.js</tspan>: Axios singleton with Dev vs Prod switching</text>
+    </g>
+
+    <!-- Box 5: Root Configs -->
+    <g transform="translate(0, 390)">
+      <rect width="395" height="120" rx="8" fill="#090d16" fill-opacity="0.95" stroke="#10b981" stroke-width="1.2" />
+      <text x="14" y="22" font-family="-apple-system, sans-serif" font-weight="800" font-size="12" fill="#34d399">☁️ APPLICATION BOOTSTRAP &amp; CONFIGS</text>
+      <text x="14" y="40" font-family="-apple-system, sans-serif" font-size="10" fill="#e2e8f0">• <tspan font-weight="700" fill="#38bdf8">main.jsx</tspan>: React 19 root with Redux Provider &amp; Router</text>
+      <text x="14" y="56" font-family="-apple-system, sans-serif" font-size="10" fill="#e2e8f0">• <tspan font-weight="700" fill="#38bdf8">App.jsx, index.css</tspan>: Root layout &amp; design system variables</text>
+      <text x="14" y="72" font-family="-apple-system, sans-serif" font-size="10" fill="#e2e8f0">• <tspan font-weight="700" fill="#34d399">db.json</tspan>: REST mock dataset (books &amp; users)</text>
+      <text x="14" y="88" font-family="-apple-system, sans-serif" font-size="10" fill="#e2e8f0">• <tspan font-weight="700" fill="#a78bfa">vercel.json</tspan>: Single Page Application URL rewriting</text>
+      <text x="14" y="104" font-family="-apple-system, sans-serif" font-size="10" fill="#e2e8f0">• <tspan font-weight="700" fill="#f59e0b">vite.config.js</tspan>: Vite 8 bundler &amp; React plugin configuration</text>
     </g>
   </g>
 </svg>

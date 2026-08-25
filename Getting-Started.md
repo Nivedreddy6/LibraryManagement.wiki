@@ -117,47 +117,58 @@ flowchart LR
 
 ---
 
-## 🛠️ NPM Script Reference
+## 🛠️ NPM Script Reference & CLI Commands
 
 <table>
-  <thead>
-    <tr>
-      <th>Command</th>
-      <th>Role</th>
-      <th>Service Badge</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>npm run dev</code></td>
-      <td>Frontend</td>
-      <td><img src="https://img.shields.io/badge/Vite-Dev_Server-646CFF?style=flat-square&logo=vite&logoColor=white" /></td>
-      <td>Starts development server with sub-millisecond Hot Module Replacement (HMR)</td>
-    </tr>
-    <tr>
-      <td><code>npm run server</code></td>
-      <td>Backend</td>
-      <td><img src="https://img.shields.io/badge/JSON_Server-Mock_API-080808?style=flat-square&logo=json&logoColor=white" /></td>
-      <td>Runs local mock REST API server watching <code>db.json</code> on port 3000</td>
-    </tr>
-    <tr>
-      <td><code>npm run build</code></td>
-      <td>Production</td>
-      <td><img src="https://img.shields.io/badge/Build-Optimized_Dist-059669?style=flat-square" /></td>
-      <td>Compiles and minifies production bundle into <code>/dist</code></td>
-    </tr>
-    <tr>
-      <td><code>npm run preview</code></td>
-      <td>Testing</td>
-      <td><img src="https://img.shields.io/badge/Preview-Local_Test-7c3aed?style=flat-square" /></td>
-      <td>Locally serves and previews the production build</td>
-    </tr>
-    <tr>
-      <td><code>npm run lint</code></td>
-      <td>Quality</td>
-      <td><img src="https://img.shields.io/badge/Oxlint-Code_Check-F38020?style=flat-square&logo=rust&logoColor=white" /></td>
-      <td>Runs Rust-powered Oxlint linter for zero syntax defects</td>
-    </tr>
-  </tbody>
+  <tr>
+    <td width="50%" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/DEV_SERVER-Vite_8-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+      <br/><br/>
+      <h4>⚡ <code>npm run dev</code></h4>
+      <p align="left">Launches Vite development server with instant Hot Module Replacement (HMR) at <code>http://localhost:5173</code>.</p>
+      <img src="https://img.shields.io/badge/Target-Frontend-646CFF?style=flat-square" />
+      <br/><br/>
+    </td>
+    <td width="50%" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/MOCK_API-JSON_Server-059669?style=for-the-badge&logo=json&logoColor=white" />
+      <br/><br/>
+      <h4>🗄️ <code>npm run server</code></h4>
+      <p align="left">Spins up local mock REST API server watching <code>db.json</code> on <code>http://127.0.0.1:3000</code> with full CRUD persistence.</p>
+      <img src="https://img.shields.io/badge/Target-Backend_REST-059669?style=flat-square" />
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/PRODUCTION-Build_Dist-7c3aed?style=for-the-badge&logo=esbuild&logoColor=white" />
+      <br/><br/>
+      <h4>📦 <code>npm run build</code></h4>
+      <p align="left">Compiles, tree-shakes, and generates minified static production assets into the <code>/dist</code> folder.</p>
+      <img src="https://img.shields.io/badge/Target-Production_Bundle-7c3aed?style=flat-square" />
+      <br/><br/>
+    </td>
+    <td width="50%" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/TESTING-Preview_Build-0284c7?style=for-the-badge&logo=vercel&logoColor=white" />
+      <br/><br/>
+      <h4>🔍 <code>npm run preview</code></h4>
+      <p align="left">Runs a local static server to test and inspect the compiled production build prior to cloud deployment.</p>
+      <img src="https://img.shields.io/badge/Target-Local_Staging-0284c7?style=flat-square" />
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/CODE_QUALITY-Oxlint_Rust-ea580c?style=for-the-badge&logo=rust&logoColor=white" />
+      <br/><br/>
+      <h4>🦀 <code>npm run lint</code></h4>
+      <p align="center">Executes the ultra-fast Rust-powered Oxlint static analyzer to ensure zero syntax errors and optimal performance.</p>
+      <img src="https://img.shields.io/badge/Target-Quality_&_Linter-ea580c?style=flat-square" />
+      <br/><br/>
+    </td>
+  </tr>
 </table>

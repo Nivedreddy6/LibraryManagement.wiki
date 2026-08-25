@@ -17,67 +17,72 @@
 
 ---
 
-## 🌐 Endpoints Summary
+## 🌐 Endpoints Summary & Authentication Matrix
 
 <table>
   <thead>
     <tr>
-      <th>Method</th>
-      <th>Route</th>
-      <th>Description</th>
-      <th>Auth Guarded</th>
+      <th>HTTP Method</th>
+      <th>Endpoint Route</th>
+      <th>Resource Description</th>
+      <th>Auth Guard Status</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><img src="https://img.shields.io/badge/GET-0284c7?style=flat-square" /></td>
+      <td><img src="https://img.shields.io/badge/HTTP_GET-0284c7?style=for-the-badge" /></td>
       <td><code>/books</code></td>
-      <td>Retrieve list of all library books</td>
-      <td><img src="https://img.shields.io/badge/Public-No_Auth-059669?style=flat-square" /></td>
+      <td>Retrieve list of all library books in catalog</td>
+      <td><img src="https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square" /></td>
     </tr>
     <tr>
-      <td><img src="https://img.shields.io/badge/GET-0284c7?style=flat-square" /></td>
+      <td><img src="https://img.shields.io/badge/HTTP_GET-0284c7?style=for-the-badge" /></td>
       <td><code>/books/:id</code></td>
-      <td>Retrieve single book details by ID</td>
-      <td><img src="https://img.shields.io/badge/Public-No_Auth-059669?style=flat-square" /></td>
+      <td>Retrieve single book details and synopsis by ID</td>
+      <td><img src="https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square" /></td>
     </tr>
     <tr>
-      <td><img src="https://img.shields.io/badge/POST-059669?style=flat-square" /></td>
+      <td><img src="https://img.shields.io/badge/HTTP_POST-059669?style=for-the-badge" /></td>
       <td><code>/books</code></td>
-      <td>Create a new book record</td>
-      <td><img src="https://img.shields.io/badge/Guarded-Auth_Required-d97706?style=flat-square" /></td>
+      <td>Create and persist a new book entry record</td>
+      <td><img src="https://img.shields.io/badge/Access-Auth_Required-dc2626?style=flat-square" /></td>
     </tr>
     <tr>
-      <td><img src="https://img.shields.io/badge/PUT-d97706?style=flat-square" /></td>
+      <td><img src="https://img.shields.io/badge/HTTP_PUT-d97706?style=for-the-badge" /></td>
       <td><code>/books/:id</code></td>
-      <td>Update an existing book record</td>
-      <td><img src="https://img.shields.io/badge/Guarded-Auth_Required-d97706?style=flat-square" /></td>
+      <td>Update and overwrite an existing book record</td>
+      <td><img src="https://img.shields.io/badge/Access-Auth_Required-dc2626?style=flat-square" /></td>
     </tr>
     <tr>
-      <td><img src="https://img.shields.io/badge/DELETE-dc2626?style=flat-square" /></td>
+      <td><img src="https://img.shields.io/badge/HTTP_DELETE-dc2626?style=for-the-badge" /></td>
       <td><code>/books/:id</code></td>
-      <td>Remove a book record by ID</td>
-      <td><img src="https://img.shields.io/badge/Guarded-Auth_Required-d97706?style=flat-square" /></td>
+      <td>Permanently remove a book record by ID</td>
+      <td><img src="https://img.shields.io/badge/Access-Auth_Required-dc2626?style=flat-square" /></td>
     </tr>
     <tr>
-      <td><img src="https://img.shields.io/badge/GET-0284c7?style=flat-square" /></td>
+      <td><img src="https://img.shields.io/badge/HTTP_GET-0284c7?style=for-the-badge" /></td>
       <td><code>/users</code></td>
-      <td>Retrieve registered users list</td>
-      <td><img src="https://img.shields.io/badge/Public-No_Auth-059669?style=flat-square" /></td>
+      <td>Retrieve list of registered users</td>
+      <td><img src="https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square" /></td>
     </tr>
     <tr>
-      <td><img src="https://img.shields.io/badge/POST-059669?style=flat-square" /></td>
+      <td><img src="https://img.shields.io/badge/HTTP_POST-059669?style=for-the-badge" /></td>
       <td><code>/users</code></td>
-      <td>Register a new user</td>
-      <td><img src="https://img.shields.io/badge/Public-No_Auth-059669?style=flat-square" /></td>
+      <td>Register a new user account</td>
+      <td><img src="https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square" /></td>
     </tr>
   </tbody>
 </table>
 
 ---
 
-## 📚 Book Object Model (`/books`)
+## 📚 Book Object Schema (`/books`)
 
+<table>
+  <tr>
+    <td width="50%" bgcolor="#0d1117" style="padding: 16px; border-radius: 8px;">
+      <img src="https://img.shields.io/badge/MODEL-Book_JSON_Schema-0284c7?style=for-the-badge&logo=json&logoColor=white" />
+      <br/><br/>
 ```json
 {
   "id": "1",
@@ -88,29 +93,46 @@
   "loanDuration": "14 Days",
   "rating": 4.8,
   "budget": "High",
-  "coverImage": "https://images.unsplash.com/photo-1532012164546-f432f2e37273?auto=format&fit=crop&q=80&w=600",
-  "highlights": "A handbook of agile software craftsmanship focusing on writing readable and maintainable code."
+  "coverImage": "https://images.unsplash.com/...",
+  "highlights": "Handbook of craftsmanship..."
 }
 ```
+    </td>
+    <td width="50%" bgcolor="#0d1117" style="padding: 16px; border-radius: 8px;">
+      <img src="https://img.shields.io/badge/SCHEMA-Field_Descriptors-7c3aed?style=for-the-badge&logo=graphql&logoColor=white" />
+      <br/><br/>
+      <table>
+        <tr>
+          <td bgcolor="#161b22"><code>title</code></td>
+          <td bgcolor="#161b22"><code>string</code> (Required) Book title</td>
+        </tr>
+        <tr>
+          <td bgcolor="#161b22"><code>author</code></td>
+          <td bgcolor="#161b22"><code>string</code> (Required) Primary author</td>
+        </tr>
+        <tr>
+          <td bgcolor="#161b22"><code>category</code></td>
+          <td bgcolor="#161b22"><code>string</code> (Required) Genre topic</td>
+        </tr>
+        <tr>
+          <td bgcolor="#161b22"><code>shelf</code></td>
+          <td bgcolor="#161b22"><code>string</code> Physical shelf coordinates</td>
+        </tr>
+        <tr>
+          <td bgcolor="#161b22"><code>rating</code></td>
+          <td bgcolor="#161b22"><code>number</code> Reader star score (1.0 - 5.0)</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 👤 User Model (`/users`)
-
-```json
-{
-  "id": "1",
-  "name": "Jane Doe",
-  "email": "jane@example.com",
-  "password": "user_password"
-}
-```
-
----
-
-## ⚡ Frontend API Client (`src/services/api.js`)
+## ⚡ Axios Client Service Pattern
 
 ```javascript
+// src/services/api.js
 import axios from "axios";
 
 const API_BASE_URL =
@@ -119,9 +141,6 @@ const API_BASE_URL =
     ? "http://localhost:3000"
     : "https://my-json-server.typicode.com/Nivedreddy6/LibraryManagement");
 
-const api = axios.create({
-  baseURL: API_BASE_URL
-});
-
+const api = axios.create({ baseURL: API_BASE_URL });
 export default api;
 ```

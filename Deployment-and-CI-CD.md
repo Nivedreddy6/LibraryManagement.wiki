@@ -17,23 +17,9 @@
 
 ---
 
-## 🌐 Production Architecture
+## 🌐 Production Cloud Architecture
 
-```
-  ┌───────────────────────────────────────────────────────────┐
-  │                 Vercel Global Edge Network                │
-  │   - Automated Git Deployments on push to 'main'           │
-  │   - SPA Rewrites via vercel.json                          │
-  │   - SSL / HTTPS by default                                │
-  └─────────────────────────────┬─────────────────────────────┘
-                                │
-                                ▼
-  ┌───────────────────────────────────────────────────────────┐
-  │                 My JSON Server (REST API)                 │
-  │   - Synced with db.json in GitHub repo                    │
-  │   - Full mock REST API endpoints                          │
-  └───────────────────────────────────────────────────────────┘
-```
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-deployment-flow.svg" width="100%" alt="Production Deployment Flow" />
 
 ---
 
@@ -57,9 +43,12 @@ To enable client-side navigation with React Router without 404 errors on page re
 ## 📦 Production Build Pipeline
 
 ```bash
-# Compile and optimize production assets
+# 1. Compile and optimize production assets into /dist
 npm run build
 
-# Preview build locally before pushing
+# 2. Preview build locally before pushing
 npm run preview
 ```
+
+> [!TIP]
+> **Zero Downtime**: Pushing commits to GitHub's `main` branch automatically triggers Vercel edge deployment builds and synchronizes mock REST data via My JSON Server.

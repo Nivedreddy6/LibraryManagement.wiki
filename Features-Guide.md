@@ -19,73 +19,19 @@
 
 ## 📖 1. Interactive Book Catalog & Detail View
 
-<table>
-  <tr>
-    <td width="50%" bgcolor="#0d1117" style="padding: 16px; border-radius: 8px;">
-      <img src="https://img.shields.io/badge/VIEW-Catalog_Grid-0284c7?style=for-the-badge&logo=react" />
-      <br/><br/>
-      <h4>🎴 Book Cards &amp; Grid View</h4>
-      <p>
-        <img src="https://img.shields.io/badge/Meta-Cover_Artwork-0284c7?style=flat-square" />
-        <img src="https://img.shields.io/badge/Meta-Genre_Category-7c3aed?style=flat-square" />
-        <img src="https://img.shields.io/badge/Meta-Shelf_Location-059669?style=flat-square" />
-        <img src="https://img.shields.io/badge/Meta-Star_Rating-eab308?style=flat-square" />
-      </p>
-      <p>Displays all library books in an ultra-responsive CSS grid with instant visual cards, rating stars, and one-click bookmarking.</p>
-    </td>
-    <td width="50%" bgcolor="#0d1117" style="padding: 16px; border-radius: 8px;">
-      <img src="https://img.shields.io/badge/VIEW-Deep_Details-7c3aed?style=for-the-badge&logo=readme" />
-      <br/><br/>
-      <h4>🔍 Detailed Book View (<code>/books/:id</code>)</h4>
-      <p>
-        <img src="https://img.shields.io/badge/Details-Loan_Duration-0284c7?style=flat-square" />
-        <img src="https://img.shields.io/badge/Details-Full_Synopsis-7c3aed?style=flat-square" />
-        <img src="https://img.shields.io/badge/Details-Author_Bio-059669?style=flat-square" />
-      </p>
-      <p>Comprehensive overview displaying extended book synopsis, borrower loan duration, and full metadata details.</p>
-    </td>
-  </tr>
-</table>
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-catalog-details.svg" width="100%" alt="Catalog and Details" />
+
+> [!TIP]
+> **Instant Browsing**: Click on any book card to navigate directly to its detailed view with full synopsis, shelf location, and loan duration.
 
 ---
 
 ## 🔍 2. Real-Time Search & Multi-Filter Engine
 
-<table>
-  <tr>
-    <td colspan="2" bgcolor="#0d1117" style="padding: 16px; border-radius: 8px;">
-      <img src="https://img.shields.io/badge/ENGINE-Multi_Filter_Engine-059669?style=for-the-badge&logo=speedtest&logoColor=white" />
-      <br/><br/>
-      <table>
-        <tr>
-          <td width="25%" bgcolor="#161b22"><b>Live Title Search</b></td>
-          <td bgcolor="#161b22"><img src="https://img.shields.io/badge/Query-Real_Time_Search-0284c7?style=flat-square" /> Case-insensitive instant title substring matching</td>
-        </tr>
-        <tr>
-          <td bgcolor="#161b22"><b>Genre Filter</b></td>
-          <td bgcolor="#161b22">
-            <img src="https://img.shields.io/badge/Genre-Computer_Science-646CFF?style=flat-square" />
-            <img src="https://img.shields.io/badge/Genre-Software_Eng-7c3aed?style=flat-square" />
-            <img src="https://img.shields.io/badge/Genre-Sci_Fi-059669?style=flat-square" />
-            <img src="https://img.shields.io/badge/Genre-Self_Help-eab308?style=flat-square" />
-          </td>
-        </tr>
-        <tr>
-          <td bgcolor="#161b22"><b>Budget / Tier</b></td>
-          <td bgcolor="#161b22">
-            <img src="https://img.shields.io/badge/Tier-Low-059669?style=flat-square" />
-            <img src="https://img.shields.io/badge/Tier-Medium-eab308?style=flat-square" />
-            <img src="https://img.shields.io/badge/Tier-High-dc2626?style=flat-square" />
-          </td>
-        </tr>
-        <tr>
-          <td bgcolor="#161b22"><b>Rating Sorter</b></td>
-          <td bgcolor="#161b22"><img src="https://img.shields.io/badge/Sort-Highest_First-0284c7?style=flat-square" /> <img src="https://img.shields.io/badge/Sort-Lowest_First-7c3aed?style=flat-square" /> Instant rating sorting</td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-filter-engine.svg" width="100%" alt="Filter Engine" />
+
+> [!NOTE]
+> **Client-Side Filtering**: Filters operate simultaneously with zero page reloads for instant query response.
 
 ---
 
@@ -110,45 +56,7 @@ sequenceDiagram
 
 ## ➕ 4. Full CRUD Book Management
 
-<table>
-  <thead>
-    <tr>
-      <th>Action</th>
-      <th>Method Badge</th>
-      <th>Endpoint Route</th>
-      <th>Operation Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>View Catalog</b></td>
-      <td><img src="https://img.shields.io/badge/HTTP_GET-0284c7?style=for-the-badge" /></td>
-      <td><code>/books</code></td>
-      <td>Loads book listings with pagination and filter support</td>
-    </tr>
-    <tr>
-      <td><b>Inspect Details</b></td>
-      <td><img src="https://img.shields.io/badge/HTTP_GET-0284c7?style=for-the-badge" /></td>
-      <td><code>/books/:id</code></td>
-      <td>Loads comprehensive single book entity</td>
-    </tr>
-    <tr>
-      <td><b>Add New Book</b></td>
-      <td><img src="https://img.shields.io/badge/HTTP_POST-059669?style=for-the-badge" /></td>
-      <td><code>/books</code></td>
-      <td>Protected form with category tags and image URL support</td>
-    </tr>
-    <tr>
-      <td><b>Edit Book</b></td>
-      <td><img src="https://img.shields.io/badge/HTTP_PUT-d97706?style=for-the-badge" /></td>
-      <td><code>/books/:id</code></td>
-      <td>Modifies existing metadata and shelf coordinates</td>
-    </tr>
-    <tr>
-      <td><b>Delete Book</b></td>
-      <td><img src="https://img.shields.io/badge/HTTP_DELETE-dc2626?style=for-the-badge" /></td>
-      <td><code>/books/:id</code></td>
-      <td>Removes records with immediate UI synchronization</td>
-    </tr>
-  </tbody>
-</table>
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-crud-matrix.svg" width="100%" alt="CRUD Operations Matrix" />
+
+> [!IMPORTANT]
+> **Protected Mutations**: Creating, editing, or deleting a book requires an authenticated session. Unauthorized requests redirect to `/login`.

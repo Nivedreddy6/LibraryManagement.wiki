@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 160" width="100%" height="100%">
+  <defs>
+    <linearGradient id="depBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#27272a" />
+    </linearGradient>
+    <radialGradient id="depGlow" cx="15%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="depBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.5" />
+    </linearGradient>
+  </defs>
+
+  <rect width="850" height="160" rx="14" fill="url(#depBg)" />
+  <circle cx="100" cy="50" r="90" fill="url(#depGlow)" />
+  <rect x="2" y="2" width="846" height="156" rx="12" fill="none" stroke="url(#depBorder)" stroke-width="1.5" />
+
+  <!-- Vercel Edge Card -->
+  <g transform="translate(30, 25)">
+    <rect width="370" height="110" rx="10" fill="#09090b" fill-opacity="0.9" stroke="#ffffff" stroke-width="1.5" />
+    <text x="18" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="15" fill="#ffffff">▲ VERCEL GLOBAL EDGE NETWORK</text>
+    <text x="18" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12" fill="#cbd5e1">• Automated CI/CD Git Triggers on Push</text>
+    <text x="18" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12" fill="#cbd5e1">• SPA URL Rewriting via vercel.json</text>
+    <text x="18" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="11" fill="#38bdf8">Edge CDN Hosting Live</text>
+  </g>
+
+  <!-- My JSON Server Card -->
+  <g transform="translate(450, 25)">
+    <rect width="370" height="110" rx="10" fill="#09090b" fill-opacity="0.9" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="18" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="15" fill="#38bdf8">📡 MY JSON SERVER CLOUD MIRROR</text>
+    <text x="18" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12" fill="#cbd5e1">• Synchronized with GitHub db.json</text>
+    <text x="18" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12" fill="#cbd5e1">• Full-Fake REST API Production Service</text>
+    <text x="18" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="11" fill="#34d399">Zero Backend Maintenance</text>
+  </g>
+</svg>

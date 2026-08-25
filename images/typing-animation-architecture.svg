@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 45" width="100%" height="45">
+  <defs>
+    <style>
+      .typing-text {
+        font-family: 'Fira Code', 'Segoe UI', monospace, -apple-system, sans-serif;
+        font-size: 18px;
+        font-weight: 700;
+        fill: #c084fc;
+        text-anchor: middle;
+      }
+      .cursor {
+        fill: #c084fc;
+        animation: blink 0.75s infinite ease-in-out;
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+      .phrase-1 { animation: cycle1 14s infinite ease-in-out; }
+      .phrase-2 { animation: cycle2 14s infinite ease-in-out; }
+      .phrase-3 { animation: cycle3 14s infinite ease-in-out; }
+      .phrase-4 { animation: cycle4 14s infinite ease-in-out; }
+
+      @keyframes cycle1 {
+        0%, 21% { opacity: 1; transform: translateY(0); }
+        25%, 100% { opacity: 0; transform: translateY(-8px); }
+      }
+      @keyframes cycle2 {
+        0%, 24% { opacity: 0; transform: translateY(8px); }
+        26%, 47% { opacity: 1; transform: translateY(0); }
+        51%, 100% { opacity: 0; transform: translateY(-8px); }
+      }
+      @keyframes cycle3 {
+        0%, 50% { opacity: 0; transform: translateY(8px); }
+        52%, 73% { opacity: 1; transform: translateY(0); }
+        77%, 100% { opacity: 0; transform: translateY(-8px); }
+      }
+      @keyframes cycle4 {
+        0%, 76% { opacity: 0; transform: translateY(8px); }
+        78%, 96% { opacity: 1; transform: translateY(0); }
+        100% { opacity: 0; transform: translateY(-8px); }
+      }
+    </style>
+  </defs>
+
+  <g transform="translate(375, 28)">
+    <g class="phrase-1">
+      <text class="typing-text">🏛️ React 19 Component Composition &amp; State Trees</text>
+    </g>
+    <g class="phrase-2">
+      <text class="typing-text">📦 Redux Toolkit Store with LocalStorage Persistence</text>
+    </g>
+    <g class="phrase-3">
+      <text class="typing-text">🚦 React Router v7 Declarative Protected Routes</text>
+    </g>
+    <g class="phrase-4">
+      <text class="typing-text">⚡ Centralized Axios Dual-Environment API Client</text>
+    </g>
+    <rect class="cursor" x="320" y="-16" width="3" height="20" rx="1.5" />
+  </g>
+</svg>

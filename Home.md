@@ -8,8 +8,6 @@
 [![Live Demo](https://img.shields.io/badge/%E2%96%B2_LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://library-management-six-silk.vercel.app)
 [![API Endpoint](https://img.shields.io/badge/📡_REST_API-MY_JSON_SERVER-080808?style=for-the-badge&logo=json&logoColor=61DAFB)](https://my-json-server.typicode.com/Nivedreddy6/LibraryManagement)
 
-<br/><br/>
-
 </div>
 
 ---
@@ -19,49 +17,31 @@
 
 ---
 
-## 🗺️ Documentation Matrix
-
-Explore the comprehensive guides and architecture specifications:
+## 🧭 Documentation Matrix
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🚀 <a href="Getting-Started">Getting Started</a></h3>
-      <p>System prerequisites, repository cloning, running the local mock API server, and Vite dev server.</p>
-      <ul>
-        <li><a href="Getting-Started#-system-prerequisites">Prerequisites & System Setup</a></li>
-        <li><a href="Getting-Started#-running-the-local-development-environment">Run Mock API + Vite Dev</a></li>
-        <li><a href="Getting-Started#-npm-script-reference">NPM CLI Command Matrix</a></li>
-      </ul>
+    <td width="50%" style="padding: 6px; border: none;">
+      <a href="Getting-Started">
+        <img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-getting-started.svg" width="100%" alt="Getting Started Guide" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🏗️ <a href="Architecture-and-Tech-Stack">Architecture & Tech Stack</a></h3>
-      <p>High-level system design, Redux Toolkit favorites state lifecycle, and React Router v7 routes.</p>
-      <ul>
-        <li><a href="Architecture-and-Tech-Stack#-system-architecture">Interactive Architecture Diagram</a></li>
-        <li><a href="Architecture-and-Tech-Stack#1-global-state-management-redux-toolkit">Redux LocalStorage Sync</a></li>
-        <li><a href="Architecture-and-Tech-Stack#-complete-technology-matrix">Full Technology Matrix</a></li>
-      </ul>
+    <td width="50%" style="padding: 6px; border: none;">
+      <a href="Architecture-and-Tech-Stack">
+        <img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-architecture.svg" width="100%" alt="Architecture &amp; Tech Stack" />
+      </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>✨ <a href="Features-Guide">Features & Capabilities</a></h3>
-      <p>Instant search filtering, multi-category selection, budget tiers, and full CRUD operations.</p>
-      <ul>
-        <li><a href="Features-Guide#-1-interactive-book-catalog">Interactive Book Catalog & Details</a></li>
-        <li><a href="Features-Guide#-2-real-time-search--multi-filtering">Multi-faceted Filter Engine</a></li>
-        <li><a href="Features-Guide#-3-redux-favorites-system">Persistent Redux Favorites</a></li>
-      </ul>
+    <td width="50%" style="padding: 6px; border: none;">
+      <a href="Features-Guide">
+        <img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-features.svg" width="100%" alt="Features Guide" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3>📡 <a href="API-Documentation">API Documentation</a></h3>
-      <p>RESTful API contracts, JSON schemas for books and users, and configured Axios service layer.</p>
-      <ul>
-        <li><a href="API-Documentation#-endpoints-summary">REST Endpoints Matrix</a></li>
-        <li><a href="API-Documentation#-book-object-model-books">Book & User JSON Schemas</a></li>
-        <li><a href="API-Documentation#-frontend-api-client-srcservicesapijs">Axios Client Integration</a></li>
-      </ul>
+    <td width="50%" style="padding: 6px; border: none;">
+      <a href="API-Documentation">
+        <img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-api.svg" width="100%" alt="API Documentation" />
+      </a>
     </td>
   </tr>
 </table>
@@ -93,7 +73,7 @@ graph TD
     
     subgraph Data Layer
         Axios -->|Local DEV: localhost:3000| DevAPI[(🗄️ JSON Server db.json)]
-        Axios -->|Production Vercel| ProdAPI[(☁️ My JSON Server Cloud)]
+        Axios -->|Production Vercel| LiveAPI[(☁️ My JSON Server Cloud)]
     end
 ```
 

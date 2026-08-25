@@ -19,70 +19,20 @@
 
 ## 🌐 Endpoints Summary & Authentication Matrix
 
-<table>
-  <thead>
-    <tr>
-      <th>HTTP Method</th>
-      <th>Endpoint Route</th>
-      <th>Resource Description</th>
-      <th>Auth Guard Status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><img src="https://img.shields.io/badge/HTTP_GET-0284c7?style=for-the-badge" /></td>
-      <td><code>/books</code></td>
-      <td>Retrieve list of all library books in catalog</td>
-      <td><img src="https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square" /></td>
-    </tr>
-    <tr>
-      <td><img src="https://img.shields.io/badge/HTTP_GET-0284c7?style=for-the-badge" /></td>
-      <td><code>/books/:id</code></td>
-      <td>Retrieve single book details and synopsis by ID</td>
-      <td><img src="https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square" /></td>
-    </tr>
-    <tr>
-      <td><img src="https://img.shields.io/badge/HTTP_POST-059669?style=for-the-badge" /></td>
-      <td><code>/books</code></td>
-      <td>Create and persist a new book entry record</td>
-      <td><img src="https://img.shields.io/badge/Access-Auth_Required-dc2626?style=flat-square" /></td>
-    </tr>
-    <tr>
-      <td><img src="https://img.shields.io/badge/HTTP_PUT-d97706?style=for-the-badge" /></td>
-      <td><code>/books/:id</code></td>
-      <td>Update and overwrite an existing book record</td>
-      <td><img src="https://img.shields.io/badge/Access-Auth_Required-dc2626?style=flat-square" /></td>
-    </tr>
-    <tr>
-      <td><img src="https://img.shields.io/badge/HTTP_DELETE-dc2626?style=for-the-badge" /></td>
-      <td><code>/books/:id</code></td>
-      <td>Permanently remove a book record by ID</td>
-      <td><img src="https://img.shields.io/badge/Access-Auth_Required-dc2626?style=flat-square" /></td>
-    </tr>
-    <tr>
-      <td><img src="https://img.shields.io/badge/HTTP_GET-0284c7?style=for-the-badge" /></td>
-      <td><code>/users</code></td>
-      <td>Retrieve list of registered users</td>
-      <td><img src="https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square" /></td>
-    </tr>
-    <tr>
-      <td><img src="https://img.shields.io/badge/HTTP_POST-059669?style=for-the-badge" /></td>
-      <td><code>/users</code></td>
-      <td>Register a new user account</td>
-      <td><img src="https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square" /></td>
-    </tr>
-  </tbody>
-</table>
+| HTTP Method | Endpoint Route | Resource Description | Auth Guard Status |
+| :--- | :--- | :--- | :---: |
+| ![GET](https://img.shields.io/badge/HTTP_GET-0284c7?style=for-the-badge) | `GET /books` | Retrieve list of all library books in catalog | ![Public](https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square) |
+| ![GET](https://img.shields.io/badge/HTTP_GET-0284c7?style=for-the-badge) | `GET /books/:id` | Retrieve single book details and synopsis by ID | ![Public](https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square) |
+| ![POST](https://img.shields.io/badge/HTTP_POST-059669?style=for-the-badge) | `POST /books` | Create and persist a new book entry record | ![Protected](https://img.shields.io/badge/Access-Auth_Required-dc2626?style=flat-square) |
+| ![PUT](https://img.shields.io/badge/HTTP_PUT-d97706?style=for-the-badge) | `PUT /books/:id` | Update and overwrite an existing book record | ![Protected](https://img.shields.io/badge/Access-Auth_Required-dc2626?style=flat-square) |
+| ![DELETE](https://img.shields.io/badge/HTTP_DELETE-dc2626?style=for-the-badge) | `DELETE /books/:id` | Permanently remove a book record by ID | ![Protected](https://img.shields.io/badge/Access-Auth_Required-dc2626?style=flat-square) |
+| ![GET](https://img.shields.io/badge/HTTP_GET-0284c7?style=for-the-badge) | `GET /users` | Retrieve list of registered users | ![Public](https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square) |
+| ![POST](https://img.shields.io/badge/HTTP_POST-059669?style=for-the-badge) | `POST /users` | Register a new user account | ![Public](https://img.shields.io/badge/Access-Public_✓-059669?style=flat-square) |
 
 ---
 
 ## 📚 Book Object Schema (`/books`)
 
-<table>
-  <tr>
-    <td width="50%" bgcolor="#0d1117" style="padding: 16px; border-radius: 8px;">
-      <img src="https://img.shields.io/badge/MODEL-Book_JSON_Schema-0284c7?style=for-the-badge&logo=json&logoColor=white" />
-      <br/><br/>
 ```json
 {
   "id": "1",
@@ -93,39 +43,25 @@
   "loanDuration": "14 Days",
   "rating": 4.8,
   "budget": "High",
-  "coverImage": "https://images.unsplash.com/...",
-  "highlights": "Handbook of craftsmanship..."
+  "coverImage": "https://images.unsplash.com/photo-1532012164546-f432f2e37273?auto=format&fit=crop&q=80&w=600",
+  "highlights": "A handbook of agile software craftsmanship focusing on writing readable and maintainable code."
 }
 ```
-    </td>
-    <td width="50%" bgcolor="#0d1117" style="padding: 16px; border-radius: 8px;">
-      <img src="https://img.shields.io/badge/SCHEMA-Field_Descriptors-7c3aed?style=for-the-badge&logo=graphql&logoColor=white" />
-      <br/><br/>
-      <table>
-        <tr>
-          <td bgcolor="#161b22"><code>title</code></td>
-          <td bgcolor="#161b22"><code>string</code> (Required) Book title</td>
-        </tr>
-        <tr>
-          <td bgcolor="#161b22"><code>author</code></td>
-          <td bgcolor="#161b22"><code>string</code> (Required) Primary author</td>
-        </tr>
-        <tr>
-          <td bgcolor="#161b22"><code>category</code></td>
-          <td bgcolor="#161b22"><code>string</code> (Required) Genre topic</td>
-        </tr>
-        <tr>
-          <td bgcolor="#161b22"><code>shelf</code></td>
-          <td bgcolor="#161b22"><code>string</code> Physical shelf coordinates</td>
-        </tr>
-        <tr>
-          <td bgcolor="#161b22"><code>rating</code></td>
-          <td bgcolor="#161b22"><code>number</code> Reader star score (1.0 - 5.0)</td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+
+### 🏷️ Field Specification
+
+| Field Key | Data Type | Required | Description |
+| :--- | :--- | :---: | :--- |
+| `id` | `string` / `number` | Auto | Unique identifier for the book record |
+| `title` | `string` | Yes | Primary title of the book |
+| `author` | `string` | Yes | Primary author or contributor |
+| `category` | `string` | Yes | Genre category tag (*Computer Science, Sci-Fi, Self-Help, etc.*) |
+| `shelf` | `string` | No | Physical library coordinates (e.g. `A-12`) |
+| `loanDuration` | `string` | No | Allowable loan period (e.g. `14 Days`) |
+| `rating` | `number` | No | Reader review rating score (1.0 to 5.0) |
+| `budget` | `string` | No | Cost/value tier (`Low`, `Medium`, `High`) |
+| `coverImage` | `string` (URL) | No | Direct URL to book cover image |
+| `highlights` | `string` | No | Short synopsis and overview summary |
 
 ---
 

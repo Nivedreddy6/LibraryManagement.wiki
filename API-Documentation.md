@@ -1,9 +1,17 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/banner-api.svg" width="100%" alt="API Reference Banner" />
+
+<br/>
+
+<a href="https://github.com/Nivedreddy6/LibraryManagement">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=F43F5E&center=true&vCenter=true&width=650&height=40&lines=GET+%2Fbooks+-+Full+Book+Catalog+Collection;POST+%2Fbooks+-+Create+New+Library+Record;PUT+%2Fbooks%2F%3Aid+-+Update+Book+Metadata;GET+%2Fusers+-+Simulated+Auth+Database" alt="Typing Animation" />
+</a>
+
+<br/>
+
 [![Back to Repository](https://img.shields.io/badge/%E2%86%A9%EF%B8%8E_BACK_TO-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nivedreddy6/LibraryManagement)
 [![Live Demo](https://img.shields.io/badge/%E2%96%B2_LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://library-management-six-silk.vercel.app)
-
-# 📡 REST API & Schema Reference
 
 </div>
 
@@ -11,15 +19,60 @@
 
 ## 🌐 Endpoints Summary
 
-| Method | Route | Description | Auth Guarded |
-| :--- | :--- | :--- | :---: |
-| `GET` | `/books` | Retrieve list of all library books | ❌ |
-| `GET` | `/books/:id` | Retrieve single book details by ID | ❌ |
-| `POST` | `/books` | Create a new book record | ✅ |
-| `PUT` | `/books/:id` | Update an existing book record | ✅ |
-| `DELETE` | `/books/:id` | Remove a book record by ID | ✅ |
-| `GET` | `/users` | Retrieve registered users list | ❌ |
-| `POST` | `/users` | Register a new user | ❌ |
+<table>
+  <thead>
+    <tr>
+      <th>Method</th>
+      <th>Route</th>
+      <th>Description</th>
+      <th>Auth Guarded</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="https://img.shields.io/badge/GET-0284c7?style=flat-square" /></td>
+      <td><code>/books</code></td>
+      <td>Retrieve list of all library books</td>
+      <td><img src="https://img.shields.io/badge/Public-No_Auth-059669?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td><img src="https://img.shields.io/badge/GET-0284c7?style=flat-square" /></td>
+      <td><code>/books/:id</code></td>
+      <td>Retrieve single book details by ID</td>
+      <td><img src="https://img.shields.io/badge/Public-No_Auth-059669?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td><img src="https://img.shields.io/badge/POST-059669?style=flat-square" /></td>
+      <td><code>/books</code></td>
+      <td>Create a new book record</td>
+      <td><img src="https://img.shields.io/badge/Guarded-Auth_Required-d97706?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td><img src="https://img.shields.io/badge/PUT-d97706?style=flat-square" /></td>
+      <td><code>/books/:id</code></td>
+      <td>Update an existing book record</td>
+      <td><img src="https://img.shields.io/badge/Guarded-Auth_Required-d97706?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td><img src="https://img.shields.io/badge/DELETE-dc2626?style=flat-square" /></td>
+      <td><code>/books/:id</code></td>
+      <td>Remove a book record by ID</td>
+      <td><img src="https://img.shields.io/badge/Guarded-Auth_Required-d97706?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td><img src="https://img.shields.io/badge/GET-0284c7?style=flat-square" /></td>
+      <td><code>/users</code></td>
+      <td>Retrieve registered users list</td>
+      <td><img src="https://img.shields.io/badge/Public-No_Auth-059669?style=flat-square" /></td>
+    </tr>
+    <tr>
+      <td><img src="https://img.shields.io/badge/POST-059669?style=flat-square" /></td>
+      <td><code>/users</code></td>
+      <td>Register a new user</td>
+      <td><img src="https://img.shields.io/badge/Public-No_Auth-059669?style=flat-square" /></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 

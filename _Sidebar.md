@@ -24,10 +24,10 @@
 
 ### 🌐 Quick Links
 
-- 🚀 [Vercel Web App](https://library-management-six-silk.vercel.app)
-- 🗄️ [Mock REST API](https://my-json-server.typicode.com/Nivedreddy6/LibraryManagement)
-- 📚 [/books Endpoint](https://my-json-server.typicode.com/Nivedreddy6/LibraryManagement/books)
-- 👤 [/users Endpoint](https://my-json-server.typicode.com/Nivedreddy6/LibraryManagement/users)
+- 🚀 [Vercel Live Application](https://library-management-six-silk.vercel.app)
+- 🗄️ [Mock REST API Endpoint](https://my-json-server.typicode.com/Nivedreddy6/LibraryManagement)
+- 📚 [/books API Endpoint](https://my-json-server.typicode.com/Nivedreddy6/LibraryManagement/books)
+- 👤 [/users API Endpoint](https://my-json-server.typicode.com/Nivedreddy6/LibraryManagement/users)
 
 ---
 

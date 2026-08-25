@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="rdmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#1f1035" />
+    </linearGradient>
+
+    <!-- Radial Glows -->
+    <radialGradient id="rdmGlow" cx="15%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="rdmBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="260" rx="14" fill="url(#rdmBg)" />
+  <circle cx="120" cy="80" r="120" fill="url(#rdmGlow)" />
+  <rect x="2" y="2" width="876" height="256" rx="12" fill="none" stroke="url(#rdmBorder)" stroke-width="1.5" />
+
+  <!-- Header Bar -->
+  <g transform="translate(30, 20)">
+    <rect width="36" height="36" rx="8" fill="#7e22ce" fill-opacity="0.3" stroke="#a855f7" stroke-width="1" />
+    <text x="8" y="24" font-size="18">🗺️</text>
+    <text x="48" y="20" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="15" fill="#ffffff" letter-spacing="0.5px">ENGINEERING ROADMAP &amp; FUTURE MILESTONES</text>
+    <text x="48" y="34" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="500" font-size="11" fill="#94a3b8">Active status tracking of core deliverables and planned capabilities</text>
+  </g>
+
+  <!-- Row 1: Completed Milestones -->
+  <g transform="translate(30, 72)">
+    <!-- Milestone 1 -->
+    <g transform="translate(0, 0)">
+      <rect width="195" height="75" rx="8" fill="#090d16" stroke="#059669" stroke-width="1.2" />
+      <rect x="10" y="8" width="60" height="18" rx="4" fill="#059669" />
+      <text x="16" y="21" font-family="-apple-system, sans-serif" font-weight="800" font-size="9" fill="#ffffff">COMPLETED</text>
+      <text x="10" y="44" font-family="-apple-system, sans-serif" font-weight="700" font-size="11" fill="#34d399">⚡ React 19 Core Engine</text>
+      <text x="10" y="60" font-family="-apple-system, sans-serif" font-size="9.5" fill="#94a3b8">Vite 8 + React Router v7</text>
+    </g>
+
+    <!-- Milestone 2 -->
+    <g transform="translate(208, 0)">
+      <rect width="195" height="75" rx="8" fill="#090d16" stroke="#059669" stroke-width="1.2" />
+      <rect x="10" y="8" width="60" height="18" rx="4" fill="#059669" />
+      <text x="16" y="21" font-family="-apple-system, sans-serif" font-weight="800" font-size="9" fill="#ffffff">COMPLETED</text>
+      <text x="10" y="44" font-family="-apple-system, sans-serif" font-weight="700" font-size="11" fill="#34d399">❤️ Redux State Sync</text>
+      <text x="10" y="60" font-family="-apple-system, sans-serif" font-size="9.5" fill="#94a3b8">LocalStorage Auto-Sync</text>
+    </g>
+
+    <!-- Milestone 3 -->
+    <g transform="translate(416, 0)">
+      <rect width="195" height="75" rx="8" fill="#090d16" stroke="#059669" stroke-width="1.2" />
+      <rect x="10" y="8" width="60" height="18" rx="4" fill="#059669" />
+      <text x="16" y="21" font-family="-apple-system, sans-serif" font-weight="800" font-size="9" fill="#ffffff">COMPLETED</text>
+      <text x="10" y="44" font-family="-apple-system, sans-serif" font-weight="700" font-size="11" fill="#34d399">🔍 Multi-Filter Engine</text>
+      <text x="10" y="60" font-family="-apple-system, sans-serif" font-size="9.5" fill="#94a3b8">Live Search + Genre Chips</text>
+    </g>
+
+    <!-- Milestone 4 -->
+    <g transform="translate(624, 0)">
+      <rect width="195" height="75" rx="8" fill="#090d16" stroke="#059669" stroke-width="1.2" />
+      <rect x="10" y="8" width="60" height="18" rx="4" fill="#059669" />
+      <text x="16" y="21" font-family="-apple-system, sans-serif" font-weight="800" font-size="9" fill="#ffffff">COMPLETED</text>
+      <text x="10" y="44" font-family="-apple-system, sans-serif" font-weight="700" font-size="11" fill="#34d399">☁️ Vercel Edge CI/CD</text>
+      <text x="10" y="60" font-family="-apple-system, sans-serif" font-size="9.5" fill="#94a3b8">My JSON Server Mirror</text>
+    </g>
+  </g>
+
+  <!-- Row 2: Planned & Future Features -->
+  <g transform="translate(30, 160)">
+    <!-- Planned 1 -->
+    <g transform="translate(0, 0)">
+      <rect width="195" height="75" rx="8" fill="#090d16" stroke="#38bdf8" stroke-width="1.2" />
+      <rect x="10" y="8" width="70" height="18" rx="4" fill="#0284c7" />
+      <text x="16" y="21" font-family="-apple-system, sans-serif" font-weight="800" font-size="9" fill="#ffffff">IN PROGRESS</text>
+      <text x="10" y="44" font-family="-apple-system, sans-serif" font-weight="700" font-size="11" fill="#38bdf8">🌓 Dark / Light Theme</text>
+      <text x="10" y="60" font-family="-apple-system, sans-serif" font-size="9.5" fill="#94a3b8">Instant UI theme toggle</text>
+    </g>
+
+    <!-- Planned 2 -->
+    <g transform="translate(208, 0)">
+      <rect width="195" height="75" rx="8" fill="#090d16" stroke="#a855f7" stroke-width="1.2" />
+      <rect x="10" y="8" width="55" height="18" rx="4" fill="#7e22ce" />
+      <text x="16" y="21" font-family="-apple-system, sans-serif" font-weight="800" font-size="9" fill="#ffffff">PLANNED</text>
+      <text x="10" y="44" font-family="-apple-system, sans-serif" font-weight="700" font-size="11" fill="#c084fc">📄 In-Browser Reader</text>
+      <text x="10" y="60" font-family="-apple-system, sans-serif" font-size="9.5" fill="#94a3b8">Sample book PDF modal</text>
+    </g>
+
+    <!-- Planned 3 -->
+    <g transform="translate(416, 0)">
+      <rect width="195" height="75" rx="8" fill="#090d16" stroke="#ec4899" stroke-width="1.2" />
+      <rect x="10" y="8" width="55" height="18" rx="4" fill="#db2777" />
+      <text x="16" y="21" font-family="-apple-system, sans-serif" font-weight="800" font-size="9" fill="#ffffff">PLANNED</text>
+      <text x="10" y="44" font-family="-apple-system, sans-serif" font-weight="700" font-size="11" fill="#f472b6">🔒 JWT Refresh Auth</text>
+      <text x="10" y="60" font-family="-apple-system, sans-serif" font-size="9.5" fill="#94a3b8">Backend token rotation</text>
+    </g>
+
+    <!-- Planned 4 -->
+    <g transform="translate(624, 0)">
+      <rect width="195" height="75" rx="8" fill="#090d16" stroke="#fbbf24" stroke-width="1.2" />
+      <rect x="10" y="8" width="50" height="18" rx="4" fill="#d97706" />
+      <text x="16" y="21" font-family="-apple-system, sans-serif" font-weight="800" font-size="9" fill="#ffffff">FUTURE</text>
+      <text x="10" y="44" font-family="-apple-system, sans-serif" font-weight="700" font-size="11" fill="#fbbf24">📊 Admin Analytics</text>
+      <text x="10" y="60" font-family="-apple-system, sans-serif" font-size="9.5" fill="#94a3b8">Loan metrics &amp; charts</text>
+    </g>
+  </g>
+</svg>

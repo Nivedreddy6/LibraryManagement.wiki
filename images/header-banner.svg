@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+
+    <!-- Glow Orbs -->
+    <radialGradient id="glowCyan" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="80%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowPink" cx="50%" cy="90%" r="50%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Title Gradient -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+
+    <!-- Border Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.6" />
+    </linearGradient>
+
+    <!-- Badge Gradients -->
+    <linearGradient id="pillGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+    <linearGradient id="pillGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#6d28d9" />
+    </linearGradient>
+    <linearGradient id="pillGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#db2777" />
+      <stop offset="100%" stop-color="#be185d" />
+    </linearGradient>
+    <linearGradient id="pillGrad4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 800; font-size: 38px; fill: url(#titleGrad); letter-spacing: 1px; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 500; font-size: 15px; fill: #cbd5e1; letter-spacing: 2px; }
+    .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 600; font-size: 12px; fill: #ffffff; }
+    .tagline { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 400; font-size: 13px; fill: #94a3b8; }
+  </style>
+
+  <!-- Background Base -->
+  <rect width="900" height="250" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Ambient Glowing Orbs -->
+  <circle cx="150" cy="80" r="180" fill="url(#glowCyan)" />
+  <circle cx="750" cy="100" r="200" fill="url(#glowPurple)" />
+  <circle cx="450" cy="200" r="160" fill="url(#glowPink)" />
+
+  <!-- Glass Card Border -->
+  <rect x="2" y="2" width="896" height="246" rx="15" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
+
+  <!-- Grid Decoration Subtle Lines -->
+  <path d="M 0 60 L 900 60 M 0 120 L 900 120 M 0 180 L 900 180" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+  <path d="M 150 0 L 150 250 M 300 0 L 300 250 M 450 0 L 450 250 M 600 0 L 600 250 M 750 0 L 750 250" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+
+  <!-- Floating Sparkles & Books Illustration Vector -->
+  <g transform="translate(68, 60)">
+    <!-- Book Icon Outline Glow -->
+    <rect x="-10" y="-5" width="64" height="64" rx="14" fill="#1e293b" fill-opacity="0.8" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="7" y="38" font-size="30">📚</text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="145" y="85" class="title">LIBRARY MANAGEMENT</text>
+  <text x="148" y="112" class="subtitle">NEXT-GENERATION FULL-STACK WEB APPLICATION</text>
+  <text x="148" y="138" class="tagline">Explore, catalog, bookmark, and manage books with real-time filters &amp; Redux state.</text>
+
+  <!-- Tech Stack Pills -->
+  <!-- Pill 1: React 19 -->
+  <g transform="translate(148, 170)">
+    <rect width="110" height="30" rx="15" fill="url(#pillGrad1)" />
+    <rect width="110" height="30" rx="15" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.6" />
+    <text x="18" y="19" class="pill-text">⚛️ React 19</text>
+  </g>
+
+  <!-- Pill 2: Redux Toolkit -->
+  <g transform="translate(270, 170)">
+    <rect width="135" height="30" rx="15" fill="url(#pillGrad2)" />
+    <rect width="135" height="30" rx="15" fill="none" stroke="#a78bfa" stroke-width="1" stroke-opacity="0.6" />
+    <text x="16" y="19" class="pill-text">📦 Redux Toolkit</text>
+  </g>
+
+  <!-- Pill 3: React Router v7 -->
+  <g transform="translate(417, 170)">
+    <rect width="125" height="30" rx="15" fill="url(#pillGrad3)" />
+    <rect width="125" height="30" rx="15" fill="none" stroke="#f472b6" stroke-width="1" stroke-opacity="0.6" />
+    <text x="14" y="19" class="pill-text">🚦 Router v7</text>
+  </g>
+
+  <!-- Pill 4: Vite 8 -->
+  <g transform="translate(554, 170)">
+    <rect width="105" height="30" rx="15" fill="url(#pillGrad1)" />
+    <rect width="105" height="30" rx="15" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.6" />
+    <text x="16" y="19" class="pill-text">⚡ Vite 8</text>
+  </g>
+
+  <!-- Pill 5: REST API -->
+  <g transform="translate(671, 170)">
+    <rect width="115" height="30" rx="15" fill="url(#pillGrad4)" />
+    <rect width="115" height="30" rx="15" fill="none" stroke="#34d399" stroke-width="1" stroke-opacity="0.6" />
+    <text x="16" y="19" class="pill-text">📡 REST API</text>
+  </g>
+
+</svg>

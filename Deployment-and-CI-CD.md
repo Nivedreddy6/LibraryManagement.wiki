@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://github.com/Nivedreddy6/LibraryManagement">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&height=40&lines=Automated+Vercel+Git+CI%2FCD+Pipeline;Client-Side+SPA+Routing+with+vercel.json;Live+My+JSON+Server+REST+API+Sync;Optimized+Vite+Production+Asset+Bundling" alt="Typing Animation" />
+  <img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/typing-animation-deployment.svg" width="100%" alt="Typing Animation" />
 </a>
 
 <br/>

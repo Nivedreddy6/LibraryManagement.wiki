@@ -6,7 +6,7 @@
 
 <!-- Typewriter In-and-Out Cursor Animation -->
 <a href="https://github.com/Nivedreddy6/LibraryManagement">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=700&height=45&lines=⚡+Full-Stack+Book+Catalog+%26+Exploration+Platform;❤️+Redux+Toolkit+Favorites+with+LocalStorage+Sync;🔍+Real-Time+Search%2C+Multi-Genre+%26+Rating+Filters;🔐+Protected+Routes+%26+Full+CRUD+REST+Engine" alt="Typing Animation" />
+  <img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/typing-animation-home.svg" width="100%" alt="Typing Animation" />
 </a>
 
 <br/>

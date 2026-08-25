@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://github.com/Nivedreddy6/LibraryManagement">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&height=40&lines=React+19+Component+Hierarchy;Redux+Toolkit+Favorites+State+Lifecycle;React+Router+v7+Protected+Routes;Centralized+Axios+API+Client+Abstraction" alt="Typing Animation" />
+  <img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/typing-animation-architecture.svg" width="100%" alt="Typing Animation" />
 </a>
 
 <br/>

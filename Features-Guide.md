@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://github.com/Nivedreddy6/LibraryManagement">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=34D399&center=true&vCenter=true&width=650&height=40&lines=Dynamic+Live+Search+%26+Multi-Genre+Filters;One-Click+Redux+Bookmarking+with+Persistence;Full+CRUD+Lifecycle+for+Library+Books;Protected+Auth+Guards+for+Admin+Actions" alt="Typing Animation" />
+  <img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/typing-animation-features.svg" width="100%" alt="Typing Animation" />
 </a>
 
 <br/>

@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://github.com/Nivedreddy6/LibraryManagement">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=40&lines=1.+Check+Node.js+and+npm+Prerequisites;2.+Clone+Repository+%26+Run+npm+install;3.+Start+Mock+API+on+port+3000;4.+Launch+Vite+Dev+Server+at+localhost%3A5173" alt="Typing Animation" />
+  <img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/typing-animation-getting-started.svg" width="100%" alt="Typing Animation" />
 </a>
 
 <br/>

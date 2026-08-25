@@ -44,31 +44,16 @@ graph TD
 
 ### 📦 1. Global State Management & Persistence
 
-![Redux](https://img.shields.io/badge/STATE_CONTAINER-Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![LocalStorage](https://img.shields.io/badge/PERSISTENCE-LocalStorage_Synced-059669?style=for-the-badge&logo=icloud&logoColor=white)
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-redux-lifecycle.svg" width="100%" alt="Redux Lifecycle" />
 
-| Module / Layer | Path Reference | Implementation Details |
-| :--- | :--- | :--- |
-| **Store Configuration** | `src/app/store.js` | Single centralized Redux store configured via `configureStore({ reducer: { favorites: favoriteReducer } })` |
-| **Favorites Slice** | `src/features/favoriteSlice.js` | Manages book bookmark collection array with instant optimistic UI updates |
-| **State Rehydration** | `favoriteSlice.js` | Automatically reads and hydrates initial state from `localStorage.getItem("favorites")` |
-| **Dispatched Actions** | `favoriteSlice.js` | `addToFavorites(book)`, `removeFromFavorites(id)`, `clearFavorites()` |
+> [!TIP]
+> **State Persistence**: The favorites collection automatically syncs with `localStorage`. When the user closes or refreshes the page, the state is rehydrated seamlessly.
 
 ---
 
 ### 🚦 2. Client-Side Routing & Protected Route Guards
 
-![Router](https://img.shields.io/badge/CLIENT_ROUTER-React_Router_v7-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![Auth Guard](https://img.shields.io/badge/ROUTE_GUARD-ProtectedRoute-0284c7?style=for-the-badge&logo=auth0&logoColor=white)
-
-| Route Path | View Component | Access Type | Description |
-| :--- | :--- | :---: | :--- |
-| `/` | `Home.jsx` | ![Public](https://img.shields.io/badge/Public-059669?style=flat-square) | Landing showcase & overview |
-| `/books` | `Books.jsx` | ![Public](https://img.shields.io/badge/Public-059669?style=flat-square) | Catalog grid with real-time filters |
-| `/books/:id` | `BookDetails.jsx` | ![Public](https://img.shields.io/badge/Public-059669?style=flat-square) | Deep metadata, ratings & synopsis |
-| `/favorites` | `Favorites.jsx` | ![Public](https://img.shields.io/badge/Public-059669?style=flat-square) | Saved Redux bookmarks dashboard |
-| `/add-book` | `AddBook.jsx` | ![Protected](https://img.shields.io/badge/Protected-dc2626?style=flat-square) | Restricted to authenticated users |
-| `/edit-book/:id` | `EditBook.jsx` | ![Protected](https://img.shields.io/badge/Protected-dc2626?style=flat-square) | Restricted to authenticated users |
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-routing-guard.svg" width="100%" alt="Routing &amp; Guards" />
 
 ```jsx
 // src/routes/ProtectedRoute.jsx
@@ -84,13 +69,7 @@ export default function ProtectedRoute({ children }) {
 
 ### ⚡ 3. Automated Dual-Environment Service Layer
 
-![Axios](https://img.shields.io/badge/SERVICE_LAYER-Axios_HTTP_Client-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
-![JSON Server](https://img.shields.io/badge/REST_API-Dual_Environment-059669?style=for-the-badge&logo=json&logoColor=white)
-
-| Environment | Base URL Target | Description |
-| :--- | :--- | :--- |
-| **Local Development** | `http://localhost:3000` | Points to local JSON Server instance watching `db.json` |
-| **Production Cloud** | `https://my-json-server.typicode.com/...` | Routes API requests to GitHub-synchronized cloud REST mirror |
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/card-service-layer.svg" width="100%" alt="Service Layer" />
 
 ```javascript
 // src/services/api.js
@@ -110,13 +89,41 @@ export default api;
 
 ## 🛠️ Complete Technology Matrix
 
-| Layer | Framework / Library | Version | Role in Project |
-| :--- | :--- | :---: | :--- |
-| **Core Framework** | ![React 19](https://img.shields.io/badge/React-19.2-20232A?style=flat-square&logo=react&logoColor=61DAFB) | `19.2.x` | Component composition, state hooks, and virtual DOM |
-| **Build Engine** | ![Vite 8](https://img.shields.io/badge/Vite-8.1-646CFF?style=flat-square&logo=vite&logoColor=FFD62E) | `8.1.x` | Instant HMR development server & production bundler |
-| **State Container** | ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-2.12-764ABC?style=flat-square&logo=redux&logoColor=white) | `2.12.x` | Centralized favorites state with localStorage sync |
-| **Routing** | ![React Router](https://img.shields.io/badge/React_Router-v7.18-CA4245?style=flat-square&logo=react-router&logoColor=white) | `7.18.x` | Dynamic client-side routing & auth protection |
-| **HTTP Client** | ![Axios](https://img.shields.io/badge/Axios-1.18-5A29E4?style=flat-square&logo=axios&logoColor=white) | `1.18.x` | Promise-based HTTP client with baseURL management |
-| **Mock API** | ![JSON Server](https://img.shields.io/badge/JSON_Server-0.17-080808?style=flat-square&logo=json&logoColor=white) | `0.17.x` | Local full-fake REST API server serving `db.json` |
-| **Iconography** | ![Lucide](https://img.shields.io/badge/Lucide_React-F56565?style=flat-square&logo=lucide&logoColor=white) | Latest | Modern tree-shakable SVG icon collection |
-| **Hosting** | ![Vercel](https://img.shields.io/badge/Vercel-Deployed-000000?style=flat-square&logo=vercel&logoColor=white) | Production | Edge CDN with automatic continuous deployment |
+<table>
+  <tr>
+    <td width="50%" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/CORE_UI-React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+      <br/><br/>
+      <h4>⚛️ React 19.2</h4>
+      <p align="center"><img src="https://img.shields.io/badge/Role-Component_Hierarchy-61DAFB?style=flat-square" /></p>
+      <br/>
+    </td>
+    <td width="50%" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/BUILD_TOOL-Vite_8-646CFF?style=for-the-badge&logo=vite&logoColor=FFD62E" />
+      <br/><br/>
+      <h4>⚡ Vite 8.1</h4>
+      <p align="center"><img src="https://img.shields.io/badge/Role-Instant_HMR_Engine-FFD62E?style=flat-square" /></p>
+      <br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/STATE_STORE-Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
+      <br/><br/>
+      <h4>📦 Redux Toolkit 2.12</h4>
+      <p align="center"><img src="https://img.shields.io/badge/Role-Global_Favorites_Sync-764ABC?style=flat-square" /></p>
+      <br/>
+    </td>
+    <td width="50%" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/ROUTING-React_Router_7-CA4245?style=for-the-badge&logo=react-router&logoColor=white" />
+      <br/><br/>
+      <h4>🚦 React Router DOM v7.18</h4>
+      <p align="center"><img src="https://img.shields.io/badge/Role-Route_Protection-CA4245?style=flat-square" /></p>
+      <br/>
+    </td>
+  </tr>
+</table>

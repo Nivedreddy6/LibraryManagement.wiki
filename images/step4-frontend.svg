@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 90" width="100%" height="100%">
+  <defs>
+    <linearGradient id="s4Bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c" />
+      <stop offset="50%" stop-color="#c2410c" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <radialGradient id="s4Glow" cx="10%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="90" rx="12" fill="url(#s4Bg)" />
+  <circle cx="50" cy="45" r="45" fill="url(#s4Glow)" />
+  <rect x="2" y="2" width="796" height="86" rx="10" fill="none" stroke="#fb923c" stroke-width="1.5" stroke-opacity="0.8" />
+  
+  <rect x="20" y="20" width="50" height="50" rx="12" fill="#0f172a" stroke="#fb923c" stroke-width="1.5" />
+  <text x="30" y="55" font-family="-apple-system, sans-serif" font-weight="900" font-size="24" fill="#fb923c">04</text>
+  
+  <text x="85" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="18" fill="#ffffff">STEP 4: LAUNCH VITE DEVELOPMENT APP</text>
+  <text x="85" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12" fill="#fed7aa">Start Vite HMR server on http://localhost:5173 to view the live interface</text>
+</svg>

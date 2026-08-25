@@ -20,113 +20,112 @@
 ## 📋 System Prerequisites
 
 <table>
-  <thead>
-    <tr>
-      <th>Tool</th>
-      <th>Minimum</th>
-      <th>Recommended</th>
-      <th>Check Command</th>
-      <th>Status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Node.js</b></td>
-      <td><code>&gt;= 18.0.0</code></td>
-      <td><code>v20.x</code> / <code>v22.x</code> (LTS)</td>
-      <td><code>node -v</code></td>
-      <td><img src="https://img.shields.io/badge/Required-✓-059669?style=flat-square" /></td>
-    </tr>
-    <tr>
-      <td><b>npm</b></td>
-      <td><code>&gt;= 9.0.0</code></td>
-      <td><code>v10.x</code>+</td>
-      <td><code>npm -v</code></td>
-      <td><img src="https://img.shields.io/badge/Required-✓-059669?style=flat-square" /></td>
-    </tr>
-    <tr>
-      <td><b>Git</b></td>
-      <td><code>&gt;= 2.30.0</code></td>
-      <td>Latest Release</td>
-      <td><code>git --version</code></td>
-      <td><img src="https://img.shields.io/badge/Required-✓-059669?style=flat-square" /></td>
-    </tr>
-  </tbody>
+  <tr>
+    <td width="33%" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/NODE.JS-v20+_LTS-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+      <h4>🟢 JavaScript Runtime</h4>
+      <p align="center"><code>node -v</code> (v18.0+ required)</p>
+      <img src="https://img.shields.io/badge/Status-Verified_✓-059669?style=flat-square" />
+      <br/><br/>
+    </td>
+    <td width="33%" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/NPM-v9+_CLI-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
+      <h4>🔴 Package Manager</h4>
+      <p align="center"><code>npm -v</code> (v9.0+ required)</p>
+      <img src="https://img.shields.io/badge/Status-Verified_✓-059669?style=flat-square" />
+      <br/><br/>
+    </td>
+    <td width="33%" align="center" bgcolor="#0d1117">
+      <br/>
+      <img src="https://img.shields.io/badge/GIT-VCS_CLI-F05032?style=for-the-badge&logo=git&logoColor=white" />
+      <h4>🟠 Version Control</h4>
+      <p align="center"><code>git --version</code> (v2.30+ required)</p>
+      <img src="https://img.shields.io/badge/Status-Verified_✓-059669?style=flat-square" />
+      <br/><br/>
+    </td>
+  </tr>
 </table>
 
 ---
 
 ## 📥 Step-by-Step Installation
 
-### 1️⃣ Clone the Repository
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/step1-clone.svg" width="100%" alt="Step 1" />
+
 ```bash
 git clone https://github.com/Nivedreddy6/LibraryManagement.git
 cd LibraryManagement
 ```
 
-### 2️⃣ Install Dependencies
+<br/>
+
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/step2-install.svg" width="100%" alt="Step 2" />
+
 ```bash
 npm install
 ```
 
-> [!NOTE]
-> All core libraries (`react@19`, `vite@8`, `@reduxjs/toolkit`, `react-router-dom@7`, `axios`, `lucide-react`, `json-server`) will be automatically installed and linked.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19.2-20232A?style=flat-square&logo=react" />
+  <img src="https://img.shields.io/badge/Vite-8.1-646CFF?style=flat-square&logo=vite" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-2.12-764ABC?style=flat-square&logo=redux" />
+  <img src="https://img.shields.io/badge/React_Router-v7-CA4245?style=flat-square&logo=react-router" />
+  <img src="https://img.shields.io/badge/Axios-1.18-5A29E4?style=flat-square&logo=axios" />
+  <img src="https://img.shields.io/badge/JSON_Server-0.17-080808?style=flat-square&logo=json" />
+</p>
 
 ---
 
 ## 🏃‍♂️ Running the Local Development Environment
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    Terminal 1: JSON Server                  │
-│   $ npm run server ──► http://127.0.0.1:3000                │
-└─────────────────────────────────────────────────────────────┘
-                               ▲
-                               │ REST API Requests
-                               ▼
-┌─────────────────────────────────────────────────────────────┐
-│                    Terminal 2: Vite Dev Server              │
-│   $ npm run dev    ──► http://localhost:5173                │
-└─────────────────────────────────────────────────────────────┘
-```
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/step3-server.svg" width="100%" alt="Step 3" />
 
-### Step 1: Start Mock REST API Server (Terminal 1)
 ```bash
+# Terminal 1: Launch JSON Server REST API
 npm run server
 ```
-- **Port**: `http://127.0.0.1:3000`
-- **Database**: Watches `db.json` with live updates and persistence.
 
-### Step 2: Start Vite Dev Server (Terminal 2)
+> [!TIP]
+> **Mock API Status**: Runs locally on `http://127.0.0.1:3000`. Watching `db.json` with immediate live updates and persistent write capability.
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/wiki/Nivedreddy6/LibraryManagement/images/step4-frontend.svg" width="100%" alt="Step 4" />
+
 ```bash
+# Terminal 2: Launch Vite Development Server
 npm run dev
 ```
-- **Local Application URL**: `http://localhost:5173`
+
+> [!IMPORTANT]
+> **Web App Status**: Open your browser at [**http://localhost:5173**](http://localhost:5173) to interact with the full client UI.
 
 ---
 
-## ⚙️ Environment Configuration
+## 🔄 Dual-Service Execution Architecture
 
-| Variable | Default Value | Purpose |
-| :--- | :--- | :--- |
-| `VITE_API_BASE_URL` | `http://localhost:3000` | Target REST API Base URL |
-
-To customize, create a `.env` file at the root:
-```env
-VITE_API_BASE_URL=http://localhost:3000
+```mermaid
+%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#1e293b', 'primaryTextColor': '#38bdf8', 'primaryBorderColor': '#38bdf8', 'lineColor': '#a855f7', 'secondaryColor': '#064e3b', 'tertiaryColor': '#4c0519'}}}%%
+flowchart LR
+    T1[💻 Terminal 1: npm run server] -->|Hosts REST API| API[(🗄️ JSON Server @ :3000)]
+    T2[💻 Terminal 2: npm run dev] -->|Hosts React Frontend| Vite[⚡ Vite Dev @ :5173]
+    Vite <-->|Live HTTP Requests| API
+    User([👤 Developer]) -->|Opens Browser| Vite
 ```
 
 ---
 
-## 🛠️ Available NPM Scripts
+## 🛠️ NPM Script Reference
 
 <table>
   <thead>
     <tr>
       <th>Command</th>
-      <th>Target</th>
-      <th>Badge</th>
-      <th>Action Description</th>
+      <th>Role</th>
+      <th>Service Badge</th>
+      <th>Description</th>
     </tr>
   </thead>
   <tbody>
@@ -158,7 +157,7 @@ VITE_API_BASE_URL=http://localhost:3000
       <td><code>npm run lint</code></td>
       <td>Quality</td>
       <td><img src="https://img.shields.io/badge/Oxlint-Code_Check-F38020?style=flat-square&logo=rust&logoColor=white" /></td>
-      <td>Runs Rust-powered Oxlint linter for code health</td>
+      <td>Runs Rust-powered Oxlint linter for zero syntax defects</td>
     </tr>
   </tbody>
 </table>

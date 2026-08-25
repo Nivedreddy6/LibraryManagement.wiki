@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="envBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#022c22" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1035" />
+    </linearGradient>
+
+    <!-- Radial Glow -->
+    <radialGradient id="envGlow" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Border Gradient -->
+    <linearGradient id="envBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="180" rx="14" fill="url(#envBg)" />
+  <circle cx="150" cy="90" r="120" fill="url(#envGlow)" />
+  <rect x="2" y="2" width="876" height="176" rx="12" fill="none" stroke="url(#envBorder)" stroke-width="1.5" />
+
+  <!-- Left: .env File Configuration Card -->
+  <g transform="translate(25, 20)">
+    <rect width="405" height="140" rx="10" fill="#090d16" fill-opacity="0.9" stroke="#34d399" stroke-width="1.2" />
+    <rect x="12" y="10" width="165" height="22" rx="4" fill="#059669" fill-opacity="0.2" stroke="#34d399" stroke-width="1" />
+    <text x="18" y="25" font-family="-apple-system, sans-serif" font-weight="800" font-size="11" fill="#34d399">⚙️ .env CONFIGURATION</text>
+    
+    <rect x="12" y="42" width="380" height="42" rx="6" fill="#161b22" />
+    <text x="22" y="62" font-family="'Fira Code', monospace" font-size="10" fill="#64748b"># Optional REST API endpoint override</text>
+    <text x="22" y="76" font-family="'Fira Code', monospace" font-weight="700" font-size="11" fill="#38bdf8">VITE_API_BASE_URL<tspan fill="#e2e8f0">=</tspan><tspan fill="#34d399">http://localhost:3000</tspan></text>
+
+    <text x="14" y="108" font-family="-apple-system, sans-serif" font-size="11" fill="#cbd5e1">• Target custom backends or local mock instances</text>
+    <text x="14" y="124" font-family="-apple-system, sans-serif" font-weight="600" font-size="10" fill="#a78bfa">Auto-evaluated during Vite runtime build</text>
+  </g>
+
+  <!-- Right: Automated Dynamic Resolution Card -->
+  <g transform="translate(450, 20)">
+    <rect width="405" height="140" rx="10" fill="#090d16" fill-opacity="0.9" stroke="#38bdf8" stroke-width="1.2" />
+    <rect x="12" y="10" width="200" height="22" rx="4" fill="#0284c7" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1" />
+    <text x="18" y="25" font-family="-apple-system, sans-serif" font-weight="800" font-size="11" fill="#38bdf8">🌐 DYNAMIC URL RESOLUTION</text>
+
+    <g transform="translate(12, 42)">
+      <rect width="380" height="38" rx="6" fill="#161b22" />
+      <rect x="8" y="8" width="65" height="22" rx="4" fill="#0284c7" />
+      <text x="14" y="23" font-family="-apple-system, sans-serif" font-weight="800" font-size="10" fill="#ffffff">DEV MODE</text>
+      <text x="82" y="23" font-family="'Fira Code', monospace" font-size="11" fill="#34d399">http://localhost:3000</text>
+    </g>
+
+    <g transform="translate(12, 88)">
+      <rect width="380" height="38" rx="6" fill="#161b22" />
+      <rect x="8" y="8" width="75" height="22" rx="4" fill="#7e22ce" />
+      <text x="14" y="23" font-family="-apple-system, sans-serif" font-weight="800" font-size="10" fill="#ffffff">PROD MODE</text>
+      <text x="92" y="23" font-family="'Fira Code', monospace" font-size="10" fill="#c084fc">https://my-json-server.typicode.com/...</text>
+    </g>
+  </g>
+</svg>

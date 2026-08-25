@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="100%" height="100%">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="fullArchBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c18" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1035" />
+    </linearGradient>
+
+    <radialGradient id="glowTopLeft" cx="15%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowBottomRight" cx="85%" cy="80%" r="60%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="620" rx="16" fill="url(#fullArchBg)" />
+  <circle cx="150" cy="150" r="180" fill="url(#glowTopLeft)" />
+  <circle cx="750" cy="480" r="200" fill="url(#glowBottomRight)" />
+  <rect x="2" y="2" width="896" height="616" rx="15" fill="none" stroke="url(#cardBorder)" stroke-width="1.5" />
+
+  <!-- Main Title Header -->
+  <g transform="translate(35, 25)">
+    <rect width="45" height="45" rx="12" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-width="1.2" />
+    <text x="11" y="30" font-size="22">🏛️</text>
+    <text x="58" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="18" fill="#ffffff" letter-spacing="0.5px">END-TO-END PROJECT ARCHITECTURE BLUEPRINT</text>
+    <text x="58" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12" fill="#94a3b8">Full-Stack Data Flow: React 19 UI ➔ Redux State ➔ Router Guards ➔ Axios ➔ REST APIs</text>
+  </g>
+
+  <!-- TIER 1: USER INTERACTION & COMPONENT HIERARCHY -->
+  <g transform="translate(35, 85)">
+    <rect width="830" height="120" rx="10" fill="#090d16" fill-opacity="0.85" stroke="#38bdf8" stroke-width="1.2" />
+    <rect x="15" y="10" width="220" height="22" rx="4" fill="#0284c7" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1" />
+    <text x="22" y="25" font-family="-apple-system, sans-serif" font-weight="800" font-size="11" fill="#38bdf8">TIER 1: PRESENTATION &amp; VIEWS</text>
+
+    <!-- Component Cards -->
+    <g transform="translate(15, 40)">
+      <rect width="185" height="65" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="10" y="20" font-family="-apple-system, sans-serif" font-weight="700" font-size="12" fill="#38bdf8">🏠 Home &amp; Navbar</text>
+      <text x="10" y="38" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">• Navbar.jsx (Active Tabs)</text>
+      <text x="10" y="52" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">• Home.jsx (Hero &amp; Badges)</text>
+    </g>
+
+    <g transform="translate(215, 40)">
+      <rect width="195" height="65" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="10" y="20" font-family="-apple-system, sans-serif" font-weight="700" font-size="12" fill="#34d399">📖 Catalog &amp; Details</text>
+      <text x="10" y="38" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">• Books.jsx &amp; BookCard.jsx</text>
+      <text x="10" y="52" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">• BookDetails.jsx (Full Meta)</text>
+    </g>
+
+    <g transform="translate(425, 40)">
+      <rect width="195" height="65" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="10" y="20" font-family="-apple-system, sans-serif" font-weight="700" font-size="12" fill="#f472b6">❤️ Favorites &amp; Auth</text>
+      <text x="10" y="38" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">• Favorites.jsx (Bookmarked)</text>
+      <text x="10" y="52" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">• Login.jsx &amp; Register.jsx</text>
+    </g>
+
+    <g transform="translate(635, 40)">
+      <rect width="180" height="65" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="10" y="20" font-family="-apple-system, sans-serif" font-weight="700" font-size="12" fill="#fbbf24">➕ CRUD Forms</text>
+      <text x="10" y="38" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">• AddBook.jsx (Guarded)</text>
+      <text x="10" y="52" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">• EditBook.jsx (Guarded)</text>
+    </g>
+  </g>
+
+  <!-- Flow Arrow 1 -->
+  <path d="M 450 205 L 450 225" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)" fill="none" />
+
+  <!-- TIER 2: STATE MANAGEMENT & ROUTE GUARDING -->
+  <g transform="translate(35, 225)">
+    <rect width="830" height="120" rx="10" fill="#090d16" fill-opacity="0.85" stroke="#a855f7" stroke-width="1.2" />
+    <rect x="15" y="10" width="280" height="22" rx="4" fill="#7e22ce" fill-opacity="0.2" stroke="#a855f7" stroke-width="1" />
+    <text x="22" y="25" font-family="-apple-system, sans-serif" font-weight="800" font-size="11" fill="#c084fc">TIER 2: REDUX STORE &amp; ROUTE GUARDS</text>
+
+    <!-- State Column -->
+    <g transform="translate(15, 40)">
+      <rect width="395" height="65" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="12" y="20" font-family="-apple-system, sans-serif" font-weight="700" font-size="12" fill="#c084fc">📦 Redux Toolkit Store &amp; Slice</text>
+      <text x="12" y="38" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">• store.js (Central Store Provider)</text>
+      <text x="12" y="52" font-family="-apple-system, sans-serif" font-size="10" fill="#34d399">• favoriteSlice.js ➔ Auto-Sync LocalStorage (Persistence)</text>
+    </g>
+
+    <!-- Router Guard Column -->
+    <g transform="translate(425, 40)">
+      <rect width="390" height="65" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="12" y="20" font-family="-apple-system, sans-serif" font-weight="700" font-size="12" fill="#f43f5e">🚦 React Router v7 &amp; ProtectedRoute</text>
+      <text x="12" y="38" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">• AppRoutes.jsx (Public vs Dynamic :id Routes)</text>
+      <text x="12" y="52" font-family="-apple-system, sans-serif" font-size="10" fill="#fbbf24">• ProtectedRoute.jsx (Checks isLoggedIn Token)</text>
+    </g>
+  </g>
+
+  <!-- Flow Arrow 2 -->
+  <path d="M 450 345 L 450 365" stroke="#a855f7" stroke-width="2" fill="none" />
+
+  <!-- TIER 3: AXIOS NETWORK & SERVICE ABSTRACTION -->
+  <g transform="translate(35, 365)">
+    <rect width="830" height="100" rx="10" fill="#090d16" fill-opacity="0.85" stroke="#34d399" stroke-width="1.2" />
+    <rect x="15" y="10" width="260" height="22" rx="4" fill="#059669" fill-opacity="0.2" stroke="#34d399" stroke-width="1" />
+    <text x="22" y="25" font-family="-apple-system, sans-serif" font-weight="800" font-size="11" fill="#34d399">TIER 3: AXIOS HTTP SERVICE LAYER</text>
+
+    <!-- Axios Client Detail -->
+    <g transform="translate(15, 38)">
+      <rect width="800" height="50" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="15" y="22" font-family="-apple-system, sans-serif" font-weight="700" font-size="12" fill="#38bdf8">⚡ src/services/api.js Singleton Instance</text>
+      <text x="15" y="40" font-family="-apple-system, sans-serif" font-size="11" fill="#cbd5e1">Dynamic Base URL Switching: <tspan fill="#34d399">DEV (http://localhost:3000)</tspan> vs <tspan fill="#c084fc">PROD (My JSON Server Cloud API)</tspan></text>
+    </g>
+  </g>
+
+  <!-- Flow Arrow 3 -->
+  <path d="M 450 465 L 450 485" stroke="#34d399" stroke-width="2" fill="none" />
+
+  <!-- TIER 4: DATA STORAGE & CLOUD INFRASTRUCTURE -->
+  <g transform="translate(35, 485)">
+    <rect width="830" height="110" rx="10" fill="#090d16" fill-opacity="0.85" stroke="#f59e0b" stroke-width="1.2" />
+    <rect x="15" y="10" width="310" height="22" rx="4" fill="#d97706" fill-opacity="0.2" stroke="#f59e0b" stroke-width="1" />
+    <text x="22" y="25" font-family="-apple-system, sans-serif" font-weight="800" font-size="11" fill="#fbbf24">TIER 4: PERSISTENT STORAGE &amp; CLOUD DEPLOY</text>
+
+    <g transform="translate(15, 40)">
+      <rect width="255" height="55" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="10" y="20" font-family="-apple-system, sans-serif" font-weight="700" font-size="11" fill="#34d399">🗄️ JSON Server (db.json)</text>
+      <text x="10" y="36" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">Local REST server on port 3000</text>
+      <text x="10" y="48" font-family="-apple-system, sans-serif" font-size="9" fill="#64748b">Watches db.json with write persistence</text>
+    </g>
+
+    <g transform="translate(285, 40)">
+      <rect width="260" height="55" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="10" y="20" font-family="-apple-system, sans-serif" font-weight="700" font-size="11" fill="#38bdf8">☁️ My JSON Server</text>
+      <text x="10" y="36" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">Live online fake REST API cloud</text>
+      <text x="10" y="48" font-family="-apple-system, sans-serif" font-size="9" fill="#64748b">GitHub repository main branch synced</text>
+    </g>
+
+    <g transform="translate(560, 40)">
+      <rect width="255" height="55" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="10" y="20" font-family="-apple-system, sans-serif" font-weight="700" font-size="11" fill="#f472b6">🚀 Vercel Edge Hosting</text>
+      <text x="10" y="36" font-family="-apple-system, sans-serif" font-size="10" fill="#94a3b8">Continuous Git deployment</text>
+      <text x="10" y="48" font-family="-apple-system, sans-serif" font-size="9" fill="#64748b">SPA routing rewrites via vercel.json</text>
+    </g>
+  </g>
+</svg>
